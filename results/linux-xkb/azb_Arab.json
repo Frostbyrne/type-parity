@@ -1,0 +1,27 @@
+{
+ "code": "azb_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ir(azb)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0143,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ir(azb)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0143,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "az",
+  "az(cyrillic)"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "code": "kas_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "pk(pak_urdu_phonetic)",
+  "cov_letters": 0.963018,
+  "cov_letters_core": 0.963053,
+  "cov_all": 0.963759,
+  "kpc": 1.1647,
+  "untypeable": [
+   [
+    "ٲ",
+    1001
+   ],
+   [
+    "ٛ",
+    988
+   ],
+   [
+    "ۍ",
+    779
+   ],
+   [
+    "ٚ",
+    673
+   ],
+   [
+    "ۄ",
+    278
+   ],
+   [
+    "٠",
+    18
+   ],
+   [
+    "ٮ",
+    6
+   ],
+   [
+    "ٿ",
+    5
+   ],
+   [
+    "ۅ",
+    5
+   ],
+   [
+    "ڙ",
+    4
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

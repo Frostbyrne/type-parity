@@ -44,13 +44,13 @@ def keysym(ch):
     return 'U%04X' % ord(ch)
 
 
-def assign(missing, base_level1):
+def assign(missing, base_level1, slots=None):
     """missing: list of (char, count) most frequent first. base_level1: {iso_key: char} for the base layout.
     Returns ({key: [lvl3, lvl4]}, unplaced)."""
     by_char = {}
     for k, c in base_level1.items():
         if c: by_char.setdefault(c.lower(), []).append(k)
-    slots = {}  # key -> [l3, l4]
+    slots = {k: list(v) for k, v in (slots or {}).items()}  # key -> [l3, l4]; continue filling existing
     unplaced = []
     pairs = {}
     for ch, _ in missing:  # pair lowercase/uppercase

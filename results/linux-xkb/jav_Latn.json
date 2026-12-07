@@ -1,0 +1,50 @@
+{
+ "code": "jav_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "id",
+  "cov_letters": 0.999798,
+  "cov_letters_core": 0.999868,
+  "cov_all": 0.999803,
+  "kpc": 1.0295,
+  "untypeable": [
+   [
+    "́",
+    15
+   ],
+   [
+    "̈",
+    4
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0286,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "id(javanese)",
+  "id(melayu-phonetic)",
+  "id(melayu-phoneticx)",
+  "id(pegon-phonetic)"
+ ]
+}

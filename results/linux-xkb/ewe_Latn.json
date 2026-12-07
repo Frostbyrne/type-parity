@@ -1,0 +1,74 @@
+{
+ "code": "ewe_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "tg",
+  "cov_letters": 0.999642,
+  "cov_letters_core": 0.999682,
+  "cov_all": 0.99965,
+  "kpc": 1.1464,
+  "untypeable": [
+   [
+    "̆",
+    27
+   ],
+   [
+    "Đ",
+    5
+   ],
+   [
+    "ƞ",
+    1
+   ],
+   [
+    "̇",
+    1
+   ],
+   [
+    "̧",
+    1
+   ],
+   [
+    "ᴐ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "tg",
+  "cov_letters": 0.999642,
+  "cov_letters_core": 0.999682,
+  "cov_all": 0.99965,
+  "kpc": 1.1464,
+  "untypeable": [
+   [
+    "̆",
+    27
+   ],
+   [
+    "Đ",
+    5
+   ],
+   [
+    "ƞ",
+    1
+   ],
+   [
+    "̇",
+    1
+   ],
+   [
+    "̧",
+    1
+   ],
+   [
+    "ᴐ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

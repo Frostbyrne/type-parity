@@ -1,0 +1,80 @@
+{
+ "code": "kor_Hang",
+ "platform": "linux-xkb",
+ "ime_required": true,
+ "native": null,
+ "any": {
+  "layout": "ara(buckwalter)",
+  "cov_letters": 0.0,
+  "cov_letters_core": 0.0,
+  "cov_all": 0.000311,
+  "kpc": 1.0,
+  "untypeable": [
+   [
+    "ᄋ",
+    10741
+   ],
+   [
+    "ᅡ",
+    9392
+   ],
+   [
+    "ᅵ",
+    7602
+   ],
+   [
+    "ᆫ",
+    6789
+   ],
+   [
+    "ᅳ",
+    6663
+   ],
+   [
+    "ᄀ",
+    5205
+   ],
+   [
+    "ᄉ",
+    4420
+   ],
+   [
+    "ᅩ",
+    4361
+   ],
+   [
+    "ᄃ",
+    4290
+   ],
+   [
+    "ᅥ",
+    4024
+   ],
+   [
+    "ᆯ",
+    3975
+   ],
+   [
+    "ᄌ",
+    3716
+   ],
+   [
+    "ᄒ",
+    3425
+   ],
+   [
+    "ᆼ",
+    3397
+   ],
+   [
+    "ᄅ",
+    3298
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": [
+  "kr",
+  "kr(kr104)"
+ ]
+}

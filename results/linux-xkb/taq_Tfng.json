@@ -1,0 +1,25 @@
+{
+ "code": "taq_Tfng",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "dz(ber)",
+  "cov_letters": 0.999374,
+  "cov_letters_core": 0.999374,
+  "cov_all": 0.999448,
+  "kpc": 1.1293,
+  "untypeable": [
+   [
+    "̣",
+    47
+   ],
+   [
+    "̌",
+    9
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

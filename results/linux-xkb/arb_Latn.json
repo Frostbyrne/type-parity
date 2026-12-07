@@ -1,0 +1,35 @@
+{
+ "code": "arb_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "sk",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0226,
+  "untypeable": [
+   [
+    "ُ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": [
+  "ara",
+  "ara(azerty)",
+  "ara(azerty_digits)",
+  "ara(buckwalter)",
+  "ara(digits)",
+  "ara(mac)",
+  "ara(mac-phonetic)",
+  "ara(olpc)",
+  "dz(ar)",
+  "eg",
+  "iq",
+  "ma",
+  "pk(ara)"
+ ]
+}

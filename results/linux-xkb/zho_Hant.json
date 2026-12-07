@@ -1,0 +1,80 @@
+{
+ "code": "zho_Hant",
+ "platform": "linux-xkb",
+ "ime_required": true,
+ "native": null,
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 0.000608,
+  "cov_letters_core": 0.000646,
+  "cov_all": 0.007532,
+  "kpc": 1.4015,
+  "untypeable": [
+   [
+    "的",
+    1451
+   ],
+   [
+    "。",
+    1116
+   ],
+   [
+    "在",
+    417
+   ],
+   [
+    "是",
+    358
+   ],
+   [
+    "有",
+    342
+   ],
+   [
+    "一",
+    332
+   ],
+   [
+    "人",
+    299
+   ],
+   [
+    "為",
+    266
+   ],
+   [
+    "和",
+    258
+   ],
+   [
+    "國",
+    222
+   ],
+   [
+    "中",
+    218
+   ],
+   [
+    "地",
+    217
+   ],
+   [
+    "、",
+    214
+   ],
+   [
+    "會",
+    204
+   ],
+   [
+    "以",
+    199
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": [
+  "cn",
+  "cn(altgr-pinyin)"
+ ]
+}

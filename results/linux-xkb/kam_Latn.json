@@ -1,0 +1,16 @@
+{
+ "code": "kam_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ke(kik)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9871,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

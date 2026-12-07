@@ -1,0 +1,42 @@
+{
+ "code": "asm_Beng",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "in(asm-kagapa)",
+  "cov_letters": 0.999944,
+  "cov_letters_core": 0.999944,
+  "cov_all": 0.999048,
+  "kpc": 1.247,
+  "untypeable": [
+   [
+    "৷",
+    99
+   ],
+   [
+    "ʼ",
+    6
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "in(ben_baishakhi)",
+  "cov_letters": 0.999944,
+  "cov_letters_core": 0.999944,
+  "cov_all": 0.999048,
+  "kpc": 1.2481,
+  "untypeable": [
+   [
+    "৷",
+    99
+   ],
+   [
+    "ʼ",
+    6
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

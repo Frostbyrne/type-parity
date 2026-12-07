@@ -1,0 +1,29 @@
+{
+ "code": "dik_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ml(fr-oss)",
+  "cov_letters": 0.997002,
+  "cov_letters_core": 0.997012,
+  "cov_all": 0.997083,
+  "kpc": 1.1857,
+  "untypeable": [
+   [
+    "ɣ",
+    266
+   ],
+   [
+    "Ɣ",
+    10
+   ],
+   [
+    "̇",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

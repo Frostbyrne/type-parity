@@ -1,0 +1,60 @@
+{
+ "code": "ind_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "id",
+  "cov_letters": 0.999589,
+  "cov_letters_core": 0.999631,
+  "cov_all": 0.9996,
+  "kpc": 1.0313,
+  "untypeable": [
+   [
+    "̂",
+    20
+   ],
+   [
+    "̃",
+    19
+   ],
+   [
+    "̈",
+    5
+   ],
+   [
+    "̊",
+    2
+   ],
+   [
+    "º",
+    1
+   ],
+   [
+    "œ",
+    1
+   ],
+   [
+    "ƒ",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(bepo)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0285,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "id(javanese)",
+  "id(melayu-phonetic)",
+  "id(melayu-phoneticx)",
+  "id(pegon-phonetic)",
+  "my",
+  "my(phonetic)"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "code": "hau_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "gh(hausa)",
+  "cov_letters": 0.994891,
+  "cov_letters_core": 0.994917,
+  "cov_all": 0.99502,
+  "kpc": 1.1494,
+  "untypeable": [
+   [
+    "ƙ",
+    465
+   ],
+   [
+    "ɓ",
+    72
+   ],
+   [
+    "Ƙ",
+    21
+   ],
+   [
+    "́",
+    10
+   ],
+   [
+    "Ɓ",
+    1
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̈",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "ie(UnicodeExpert)",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999991,
+  "kpc": 1.0435,
+  "untypeable": [
+   [
+    "ƴ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

@@ -1,0 +1,16 @@
+{
+ "code": "tso_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0258,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

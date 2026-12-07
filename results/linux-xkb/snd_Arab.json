@@ -1,0 +1,42 @@
+{
+ "code": "snd_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "pk(snd)",
+  "cov_letters": 0.999762,
+  "cov_letters_core": 0.999773,
+  "cov_all": 0.999771,
+  "kpc": 1.0769,
+  "untypeable": [
+   [
+    "ی",
+    21
+   ],
+   [
+    "ں",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "pk(snd)",
+  "cov_letters": 0.999762,
+  "cov_letters_core": 0.999773,
+  "cov_all": 0.999771,
+  "kpc": 1.0769,
+  "untypeable": [
+   [
+    "ی",
+    21
+   ],
+   [
+    "ں",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

@@ -1,0 +1,58 @@
+{
+ "code": "fuv_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "gh(fula)",
+  "cov_letters": 0.987761,
+  "cov_letters_core": 0.987821,
+  "cov_all": 0.988093,
+  "kpc": 1.1636,
+  "untypeable": [
+   [
+    "ɓ",
+    1149
+   ],
+   [
+    "Ɓ",
+    24
+   ],
+   [
+    "́",
+    7
+   ],
+   [
+    "ŋ",
+    3
+   ],
+   [
+    "̀",
+    2
+   ],
+   [
+    "̆",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "cm(qwerty)",
+  "cov_letters": 0.999969,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.99997,
+  "kpc": 1.0588,
+  "untypeable": [
+   [
+    "ı",
+    2
+   ],
+   [
+    "̆",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

@@ -1,0 +1,80 @@
+{
+ "code": "zho_Hans",
+ "platform": "linux-xkb",
+ "ime_required": true,
+ "native": null,
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 0.000679,
+  "cov_letters_core": 0.000719,
+  "cov_all": 0.018733,
+  "kpc": 1.6248,
+  "untypeable": [
+   [
+    "的",
+    1490
+   ],
+   [
+    "。",
+    1153
+   ],
+   [
+    "在",
+    445
+   ],
+   [
+    "是",
+    420
+   ],
+   [
+    "一",
+    392
+   ],
+   [
+    "有",
+    332
+   ],
+   [
+    "和",
+    329
+   ],
+   [
+    "人",
+    305
+   ],
+   [
+    "了",
+    263
+   ],
+   [
+    "这",
+    262
+   ],
+   [
+    "为",
+    256
+   ],
+   [
+    "地",
+    237
+   ],
+   [
+    "大",
+    234
+   ],
+   [
+    "国",
+    214
+   ],
+   [
+    "会",
+    210
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": [
+  "cn",
+  "cn(altgr-pinyin)"
+ ]
+}

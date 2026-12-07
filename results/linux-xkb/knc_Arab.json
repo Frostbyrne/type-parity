@@ -1,0 +1,57 @@
+{
+ "code": "knc_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "pk(pak_urdu_phonetic)",
+  "cov_letters": 0.999875,
+  "cov_letters_core": 0.999875,
+  "cov_all": 0.99916,
+  "kpc": 1.3962,
+  "untypeable": [
+   [
+    "٠",
+    25
+   ],
+   [
+    "١",
+    14
+   ],
+   [
+    "ڤ",
+    12
+   ],
+   [
+    "٢",
+    6
+   ],
+   [
+    "٩",
+    6
+   ],
+   [
+    "٥",
+    5
+   ],
+   [
+    "٧",
+    5
+   ],
+   [
+    "٤",
+    4
+   ],
+   [
+    "٦",
+    3
+   ],
+   [
+    "٨",
+    2
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

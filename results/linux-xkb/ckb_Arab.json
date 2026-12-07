@@ -1,0 +1,47 @@
+{
+ "code": "ckb_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "iq(ku_ara)",
+  "cov_letters": 0.999907,
+  "cov_letters_core": 0.999907,
+  "cov_all": 0.99991,
+  "kpc": 1.0635,
+  "untypeable": [
+   [
+    "ھ",
+    10
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "iq(ku_ara)",
+  "cov_letters": 0.999907,
+  "cov_letters_core": 0.999907,
+  "cov_all": 0.99991,
+  "kpc": 1.0635,
+  "untypeable": [
+   [
+    "ھ",
+    10
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": [
+  "iq(ku)",
+  "iq(ku_alt)",
+  "iq(ku_f)",
+  "ir(ku)",
+  "ir(ku_alt)",
+  "ir(ku_f)",
+  "sy(ku)",
+  "sy(ku_alt)",
+  "sy(ku_f)",
+  "tr(ku)",
+  "tr(ku_alt)",
+  "tr(ku_f)"
+ ]
+}

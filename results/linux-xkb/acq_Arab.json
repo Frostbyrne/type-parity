@@ -1,0 +1,24 @@
+{
+ "code": "acq_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ara(azerty)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0121,
+  "untypeable": [],
+  "n_native_layouts": 12
+ },
+ "any": {
+  "layout": "ara(azerty)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0121,
+  "untypeable": [],
+  "n_native_layouts": 12
+ },
+ "native_excluded_by_script": []
+}

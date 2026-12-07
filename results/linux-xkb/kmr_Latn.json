@@ -1,0 +1,24 @@
+{
+ "code": "kmr_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "iq(ku_alt)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0283,
+  "untypeable": [],
+  "n_native_layouts": 14
+ },
+ "any": {
+  "layout": "fr(bepo)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9825,
+  "untypeable": [],
+  "n_native_layouts": 14
+ },
+ "native_excluded_by_script": []
+}

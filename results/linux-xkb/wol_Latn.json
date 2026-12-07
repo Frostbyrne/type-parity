@@ -1,0 +1,41 @@
+{
+ "code": "wol_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "sn",
+  "cov_letters": 0.987521,
+  "cov_letters_core": 0.98754,
+  "cov_all": 0.987865,
+  "kpc": 1.0135,
+  "untypeable": [
+   [
+    "̈",
+    1286
+   ],
+   [
+    "̂",
+    9
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "it(scn)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.029,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

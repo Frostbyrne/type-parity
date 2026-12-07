@@ -1,4 +1,58 @@
 {
+ "ace_Arab": {
+  "base": "id(melayu-phoneticx)",
+  "base_cov": 0.999758,
+  "new_cov": 1.0,
+  "base_kpc": 1.1145,
+  "new_kpc": 1.1147,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "⹁",
+    130
+   ],
+   [
+    "۰",
+    61
+   ],
+   [
+    "۲",
+    31
+   ],
+   [
+    "۸",
+    13
+   ],
+   [
+    "۹",
+    9
+   ]
+  ]
+ },
+ "ace_Latn": {
+  "base": "id",
+  "base_cov": 0.981273,
+  "new_cov": 0.999975,
+  "base_kpc": 1.0293,
+  "new_kpc": 1.0565,
+  "added": 4,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ł",
+    1
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̆",
+    1
+   ]
+  ]
+ },
  "aka_Latn": {
   "base": "gh(akan)",
   "base_cov": 0.993828,
@@ -26,10 +80,202 @@
    ]
   ]
  },
+ "asm_Beng": {
+  "base": "in(asm-kagapa)",
+  "base_cov": 0.999944,
+  "new_cov": 1.0,
+  "base_kpc": 1.247,
+  "new_kpc": 1.247,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "৷",
+    99
+   ]
+  ]
+ },
+ "azj_Latn": {
+  "base": "az",
+  "base_cov": 0.999883,
+  "new_cov": 0.999984,
+  "base_kpc": 0.9834,
+  "new_kpc": 0.9836,
+  "added": 2,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "́",
+    2
+   ]
+  ]
+ },
+ "bam_Latn": {
+  "base": "ml",
+  "base_cov": 0.991316,
+  "new_cov": 1.0,
+  "base_kpc": 1.1386,
+  "new_kpc": 1.1459,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": []
+ },
+ "ban_Latn": {
+  "base": "id",
+  "base_cov": 0.99712,
+  "new_cov": 0.999951,
+  "base_kpc": 1.028,
+  "new_kpc": 1.0307,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    3
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "bjn_Arab": {
+  "base": "id(melayu-phoneticx)",
+  "base_cov": 0.98987,
+  "new_cov": 0.99999,
+  "base_kpc": 1.0866,
+  "new_kpc": 1.0959,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ۜ",
+    1
+   ]
+  ]
+ },
+ "bjn_Latn": {
+  "base": "id",
+  "base_cov": 0.999853,
+  "new_cov": 0.999931,
+  "base_kpc": 1.0305,
+  "new_kpc": 1.0306,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̇",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "bug_Latn": {
+  "base": "id",
+  "base_cov": 0.971394,
+  "new_cov": 0.999949,
+  "base_kpc": 1.0298,
+  "new_kpc": 1.0599,
+  "added": 2,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    2
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̄",
+    1
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "ckb_Arab": {
+  "base": "iq(ku_ara)",
+  "base_cov": 0.999907,
+  "new_cov": 1.0,
+  "base_kpc": 1.0635,
+  "new_kpc": 1.0636,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": []
+ },
+ "dik_Latn": {
+  "base": "ml(fr-oss)",
+  "base_cov": 0.997002,
+  "new_cov": 0.999989,
+  "base_kpc": 1.1857,
+  "new_kpc": 1.1881,
+  "added": 2,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̇",
+    1
+   ]
+  ]
+ },
+ "ewe_Latn": {
+  "base": "tg",
+  "base_cov": 0.999642,
+  "new_cov": 0.99996,
+  "base_kpc": 1.1464,
+  "new_kpc": 1.1467,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ƞ",
+    1
+   ],
+   [
+    "̇",
+    1
+   ],
+   [
+    "̧",
+    1
+   ],
+   [
+    "ᴐ",
+    1
+   ]
+  ]
+ },
  "fon_Latn": {
   "base": "tg",
-  "base_cov": 0.998783,
-  "new_cov": 0.999817,
+  "base_cov": 0.998801,
+  "new_cov": 0.999835,
   "base_kpc": 1.2473,
   "new_kpc": 1.2483,
   "added": 3,
@@ -37,10 +283,6 @@
   "still_untypeable": [
    [
     "Ð",
-    3
-   ],
-   [
-    "̀",
     3
    ],
    [
@@ -54,6 +296,156 @@
    [
     "̰",
     2
+   ],
+   [
+    "º",
+    1
+   ]
+  ]
+ },
+ "fuv_Latn": {
+  "base": "gh(fula)",
+  "base_cov": 0.987761,
+  "new_cov": 0.999938,
+  "base_kpc": 1.1636,
+  "new_kpc": 1.1738,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ŋ",
+    3
+   ],
+   [
+    "̀",
+    2
+   ],
+   [
+    "̆",
+    1
+   ]
+  ]
+ },
+ "hau_Latn": {
+  "base": "gh(hausa)",
+  "base_cov": 0.994891,
+  "new_cov": 0.999982,
+  "base_kpc": 1.1494,
+  "new_kpc": 1.1538,
+  "added": 5,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̆",
+    1
+   ],
+   [
+    "̈",
+    1
+   ]
+  ]
+ },
+ "ibo_Latn": {
+  "base": "ng(igbo)",
+  "base_cov": 0.998133,
+  "new_cov": 0.999915,
+  "base_kpc": 0.9248,
+  "new_kpc": 0.9269,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̃",
+    3
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̦",
+    1
+   ]
+  ]
+ },
+ "ind_Latn": {
+  "base": "id",
+  "base_cov": 0.999589,
+  "new_cov": 0.999958,
+  "base_kpc": 1.0313,
+  "new_kpc": 1.0318,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̊",
+    2
+   ],
+   [
+    "º",
+    1
+   ],
+   [
+    "œ",
+    1
+   ],
+   [
+    "ƒ",
+    1
+   ]
+  ]
+ },
+ "jav_Latn": {
+  "base": "id",
+  "base_cov": 0.999798,
+  "new_cov": 0.99993,
+  "base_kpc": 1.0295,
+  "new_kpc": 1.0296,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "kas_Arab": {
+  "base": "pk(pak_urdu_phonetic)",
+  "base_cov": 0.963018,
+  "new_cov": 0.99996,
+  "base_kpc": 1.1647,
+  "new_kpc": 1.2014,
+  "added": 8,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "٠",
+    18
+   ],
+   [
+    "ڙ",
+    4
    ]
   ]
  },
@@ -80,6 +472,288 @@
    ],
    [
     "ʈ",
+    1
+   ]
+  ]
+ },
+ "knc_Arab": {
+  "base": "pk(pak_urdu_phonetic)",
+  "base_cov": 0.999875,
+  "new_cov": 1.0,
+  "base_kpc": 1.3962,
+  "new_kpc": 1.3963,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "٠",
+    25
+   ],
+   [
+    "١",
+    14
+   ],
+   [
+    "٢",
+    6
+   ],
+   [
+    "٩",
+    6
+   ],
+   [
+    "٥",
+    5
+   ]
+  ]
+ },
+ "knc_Latn": {
+  "base": "cm(mmuock)",
+  "base_cov": 0.983541,
+  "new_cov": 1.0,
+  "base_kpc": 1.1275,
+  "new_kpc": 1.1415,
+  "added": 2,
+  "compiles": true,
+  "still_untypeable": []
+ },
+ "ltg_Latn": {
+  "base": "lv(ergonomic)",
+  "base_cov": 0.999957,
+  "new_cov": 1.0,
+  "base_kpc": 0.9799,
+  "new_kpc": 0.9799,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": []
+ },
+ "min_Arab": {
+  "base": "id(melayu-phoneticx)",
+  "base_cov": 0.990132,
+  "new_cov": 0.999981,
+  "base_kpc": 1.0781,
+  "new_kpc": 1.0868,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̇",
+    1
+   ],
+   [
+    "ﮎ",
+    1
+   ]
+  ]
+ },
+ "min_Latn": {
+  "base": "id",
+  "base_cov": 0.999821,
+  "new_cov": 0.999915,
+  "base_kpc": 1.0292,
+  "new_kpc": 1.0293,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̇",
+    1
+   ]
+  ]
+ },
+ "nus_Latn": {
+  "base": "gh(gillbt)",
+  "base_cov": 0.942436,
+  "new_cov": 1.0,
+  "base_kpc": 1.1218,
+  "new_kpc": 1.1711,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": []
+ },
+ "snd_Arab": {
+  "base": "pk(snd)",
+  "base_cov": 0.999762,
+  "new_cov": 0.999989,
+  "base_kpc": 1.0769,
+  "new_kpc": 1.0771,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ں",
+    1
+   ]
+  ]
+ },
+ "sun_Latn": {
+  "base": "id",
+  "base_cov": 0.9881,
+  "new_cov": 0.999957,
+  "base_kpc": 1.0294,
+  "new_kpc": 1.0406,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̆",
+    2
+   ],
+   [
+    "̀",
+    1
+   ],
+   [
+    "̈",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "taq_Latn": {
+  "base": "dz(azerty-deadkeys)",
+  "base_cov": 0.983853,
+  "new_cov": 0.999981,
+  "base_kpc": 1.128,
+  "new_kpc": 1.1416,
+  "added": 4,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ɔ",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "taq_Tfng": {
+  "base": "dz(ber)",
+  "base_cov": 0.999374,
+  "new_cov": 1.0,
+  "base_kpc": 1.1293,
+  "new_kpc": 1.1299,
+  "added": 2,
+  "compiles": true,
+  "still_untypeable": []
+ },
+ "twi_Latn": {
+  "base": "gh(akan)",
+  "base_cov": 0.999206,
+  "new_cov": 0.99992,
+  "base_kpc": 1.0328,
+  "new_kpc": 1.0335,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "wol_Latn": {
+  "base": "sn",
+  "base_cov": 0.987521,
+  "new_cov": 0.999981,
+  "base_kpc": 1.0135,
+  "new_kpc": 1.0256,
+  "added": 2,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̆",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "yor_Latn": {
+  "base": "ng(yoruba)",
+  "base_cov": 0.799137,
+  "new_cov": 0.999945,
+  "base_kpc": 0.9523,
+  "new_kpc": 1.2517,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̣",
+    2
+   ],
+   [
+    "̂",
+    1
+   ]
+  ]
+ },
+ "zsm_Latn": {
+  "base": "id",
+  "base_cov": 0.999838,
+  "new_cov": 0.999927,
+  "base_kpc": 1.0272,
+  "new_kpc": 1.0273,
+  "added": 1,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̧",
     1
    ]
   ]

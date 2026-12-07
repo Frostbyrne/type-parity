@@ -1,0 +1,489 @@
+{
+ "sanity": [
+  [
+   "eng_Latn",
+   "us",
+   {
+    "cov_letters": 0.999776,
+    "cov_letters_core": 0.999869,
+    "cov_all": 0.999782,
+    "kpc": 1.0323,
+    "untypeable": [
+     [
+      "́",
+      14
+     ],
+     [
+      "̈",
+      4
+     ],
+     [
+      "̆",
+      2
+     ],
+     [
+      "ł",
+      1
+     ],
+     [
+      "̃",
+      1
+     ],
+     [
+      "̇",
+      1
+     ],
+     [
+      "̧",
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   "fra_Latn",
+   "fr",
+   {
+    "cov_letters": 0.999894,
+    "cov_letters_core": 0.999902,
+    "cov_all": 0.999898,
+    "kpc": 1.0043,
+    "untypeable": [
+     [
+      "œ",
+      12
+     ],
+     [
+      "̃",
+      1
+     ],
+     [
+      "̧",
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   "vie_Latn",
+   "vn",
+   {
+    "cov_letters": 0.999958,
+    "cov_letters_core": 0.999993,
+    "cov_all": 0.999959,
+    "kpc": 0.9158,
+    "untypeable": [
+     [
+      "̈",
+      4
+     ],
+     [
+      "̆",
+      1
+     ],
+     [
+      "̧",
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   "yor_Latn",
+   "ng(yoruba)",
+   {
+    "cov_letters": 0.799137,
+    "cov_letters_core": 0.799168,
+    "cov_all": 0.803184,
+    "kpc": 0.9523,
+    "untypeable": [
+     [
+      "́",
+      13433
+     ],
+     [
+      "̀",
+      12093
+     ],
+     [
+      "̨",
+      11
+     ],
+     [
+      "̈",
+      4
+     ],
+     [
+      "̣",
+      2
+     ],
+     [
+      "̂",
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   "hin_Deva",
+   "in(bolnagri)",
+   {
+    "cov_letters": 1.0,
+    "cov_letters_core": 1.0,
+    "cov_all": 1.0,
+    "kpc": 1.1763,
+    "untypeable": []
+   }
+  ],
+  [
+   "hin_Deva",
+   "in",
+   {
+    "cov_letters": 1.0,
+    "cov_letters_core": 1.0,
+    "cov_all": 1.0,
+    "kpc": 1.1031,
+    "untypeable": []
+   }
+  ],
+  [
+   "tha_Thai",
+   "th",
+   {
+    "cov_letters": 1.0,
+    "cov_letters_core": 1.0,
+    "cov_all": 1.0,
+    "kpc": 1.0603,
+    "untypeable": []
+   }
+  ],
+  [
+   "lao_Laoo",
+   "la",
+   {
+    "cov_letters": 1.0,
+    "cov_letters_core": 1.0,
+    "cov_all": 1.0,
+    "kpc": 1.0442,
+    "untypeable": []
+   }
+  ],
+  [
+   "jav_Latn",
+   "id(javanese)",
+   {
+    "cov_letters": 0.0,
+    "cov_letters_core": 0.0,
+    "cov_all": 0.004208,
+    "kpc": 1.1351,
+    "untypeable": [
+     [
+      "a",
+      19711
+     ],
+     [
+      "n",
+      13650
+     ],
+     [
+      "i",
+      9713
+     ],
+     [
+      "e",
+      8273
+     ],
+     [
+      "g",
+      7313
+     ],
+     [
+      "k",
+      6172
+     ],
+     [
+      "u",
+      5438
+     ],
+     [
+      "s",
+      5238
+     ],
+     [
+      "r",
+      4601
+     ],
+     [
+      "t",
+      4085
+     ],
+     [
+      "l",
+      3945
+     ],
+     [
+      "m",
+      3315
+     ],
+     [
+      "o",
+      3262
+     ],
+     [
+      "d",
+      3111
+     ],
+     [
+      "p",
+      2708
+     ]
+    ]
+   }
+  ],
+  [
+   "jav_Latn",
+   "us",
+   {
+    "cov_letters": 0.999798,
+    "cov_letters_core": 0.999868,
+    "cov_all": 0.999803,
+    "kpc": 1.0295,
+    "untypeable": [
+     [
+      "́",
+      15
+     ],
+     [
+      "̈",
+      4
+     ],
+     [
+      "̆",
+      2
+     ],
+     [
+      "̃",
+      1
+     ],
+     [
+      "̧",
+      1
+     ]
+    ]
+   }
+  ]
+ ],
+ "n_layouts": 597,
+ "failed": [
+  "custom"
+ ],
+ "compose_multi_dropped": 3589,
+ "compose_unknown": 0,
+ "compose_kept": 1556,
+ "names": {
+  "shn_Mymr": "Shan",
+  "tum_Latn": "Tumbuka",
+  "dzo_Tibt": "Dzongkha",
+  "mya_Mymr": "Burmese",
+  "ell_Grek": "Greek",
+  "spa_Latn": "Spanish",
+  "tam_Taml": "Tamil",
+  "kik_Latn": "Kikuyu",
+  "gle_Latn": "Irish",
+  "nso_Latn": "Northern Sotho",
+  "mal_Mlym": "Malayalam",
+  "bod_Tibt": "Tibetan",
+  "ron_Latn": "Romanian",
+  "bel_Cyrl": "Belarusian",
+  "smo_Latn": "Samoan",
+  "als_Latn": "Tosk Albanian",
+  "khm_Khmr": "Khmer",
+  "mri_Latn": "Māori",
+  "glg_Latn": "Galician",
+  "hye_Armn": "Armenian",
+  "mlt_Latn": "Maltese",
+  "lij_Latn": "Ligurian",
+  "tgk_Cyrl": "Tajik",
+  "ltz_Latn": "Luxembourgish",
+  "azj_Latn": "North Azerbaijani",
+  "fur_Latn": "Friulian",
+  "kat_Geor": "Georgian",
+  "nus_Latn": "Nuer",
+  "por_Latn": "Portuguese",
+  "kbp_Latn": "Kabiyè",
+  "cat_Latn": "Catalan",
+  "rus_Cyrl": "Russian",
+  "ydd_Hebr": "Eastern Yiddish",
+  "oci_Latn": "Occitan",
+  "tuk_Latn": "Turkmen",
+  "uig_Arab": "Uyghur",
+  "fra_Latn": "French",
+  "sat_Olck": "Santali",
+  "pol_Latn": "Polish",
+  "knc_Latn": "Central Kanuri (Latin)",
+  "pap_Latn": "Papiamento",
+  "kan_Knda": "Kannada",
+  "vie_Latn": "Vietnamese",
+  "scn_Latn": "Sicilian",
+  "hun_Latn": "Hungarian",
+  "bul_Cyrl": "Bulgarian",
+  "mni_Beng": "Manipuri",
+  "mkd_Cyrl": "Macedonian",
+  "szl_Latn": "Silesian",
+  "khk_Cyrl": "Halh Mongolian",
+  "tur_Latn": "Turkish",
+  "ast_Latn": "Asturian",
+  "ory_Orya": "Odia",
+  "kaz_Cyrl": "Kazakh",
+  "kir_Cyrl": "Kyrgyz",
+  "fon_Latn": "Fon",
+  "ukr_Cyrl": "Ukrainian",
+  "mar_Deva": "Marathi",
+  "ibo_Latn": "Igbo",
+  "lvs_Latn": "Standard Latvian",
+  "crh_Latn": "Crimean Tatar",
+  "fao_Latn": "Faroese",
+  "pan_Guru": "Punjabi",
+  "tel_Telu": "Telugu",
+  "bak_Cyrl": "Bashkir",
+  "grn_Latn": "Guarani",
+  "tat_Cyrl": "Tatar",
+  "aka_Latn": "Akan",
+  "hin_Deva": "Hindi",
+  "slk_Latn": "Slovak",
+  "umb_Latn": "Umbundu",
+  "dyu_Latn": "Dyula",
+  "vec_Latn": "Venetian",
+  "sin_Sinh": "Sinhala",
+  "bos_Latn": "Bosnian",
+  "epo_Latn": "Esperanto",
+  "lao_Laoo": "Lao",
+  "srp_Cyrl": "Serbian",
+  "lit_Latn": "Lithuanian",
+  "kab_Latn": "Kabyle",
+  "kea_Latn": "Kabuverdianu",
+  "slv_Latn": "Slovenian",
+  "ben_Beng": "Bangla",
+  "kmr_Latn": "Northern Kurdish",
+  "ltg_Latn": "Latgalian",
+  "mai_Deva": "Maithili",
+  "isl_Latn": "Icelandic",
+  "urd_Arab": "Urdu",
+  "san_Deva": "Sanskrit",
+  "bho_Deva": "Bhojpuri",
+  "hrv_Latn": "Croatian",
+  "ckb_Arab": "Central Kurdish",
+  "sag_Latn": "Sango",
+  "awa_Deva": "Awadhi",
+  "twi_Latn": "Twi",
+  "npi_Deva": "Nepali",
+  "ewe_Latn": "Ewe",
+  "guj_Gujr": "Gujarati",
+  "hne_Deva": "Chhattisgarhi",
+  "mag_Deva": "Magahi",
+  "bam_Latn": "Bambara",
+  "est_Latn": "Estonian",
+  "tha_Thai": "Thai",
+  "yor_Latn": "Yoruba",
+  "ces_Latn": "Czech",
+  "kas_Deva": "Kashmiri (Devanagari)",
+  "kas_Arab": "Kashmiri (Arabic)",
+  "min_Arab": "Minangkabau (Arabic)",
+  "asm_Beng": "Assamese",
+  "hau_Latn": "Hausa",
+  "wol_Latn": "Wolof",
+  "cym_Latn": "Welsh",
+  "taq_Tfng": "Tamasheq (Tifinagh)",
+  "pes_Arab": "Iranian Persian",
+  "bjn_Arab": "Banjar (Arabic)",
+  "pbt_Arab": "Southern Pashto",
+  "taq_Latn": "Tamasheq (Latin)",
+  "prs_Arab": "Persian (Afghanistan)",
+  "snd_Arab": "Sindhi",
+  "mos_Latn": "Mossi",
+  "tzm_Tfng": "Central Atlas Tamazight",
+  "ace_Latn": "Acehnese (Latin)",
+  "ayr_Latn": "Central Aymara",
+  "arb_Arab": "Standard Arabic (Arabic)",
+  "azb_Arab": "South Azerbaijani",
+  "ars_Arab": "Najdi Arabic",
+  "kam_Latn": "Kamba",
+  "knc_Arab": "Central Kanuri (Arabic)",
+  "fuv_Latn": "Nigerian Fulfulde",
+  "acq_Arab": "Ta'izzi-Adeni Arabic",
+  "arz_Arab": "Egyptian Arabic",
+  "ary_Arab": "Moroccan Arabic",
+  "acm_Arab": "Mesopotamian Arabic",
+  "aeb_Arab": "Tunisian Arabic",
+  "ace_Arab": "Acehnese (Arabic)",
+  "afr_Latn": "Afrikaans",
+  "dik_Latn": "Southwestern Dinka",
+  "ajp_Arab": "South Levantine Arabic",
+  "apc_Arab": "North Levantine Arabic",
+  "heb_Hebr": "Hebrew",
+  "lim_Latn": "Limburgish",
+  "quy_Latn": "Ayacucho Quechua",
+  "kmb_Latn": "Kimbundu",
+  "cjk_Latn": "Chokwe",
+  "lmo_Latn": "Lombard",
+  "nld_Latn": "Dutch",
+  "tir_Ethi": "Tigrinya",
+  "lus_Latn": "Mizo",
+  "plt_Latn": "Plateau Malagasy",
+  "amh_Ethi": "Amharic",
+  "gla_Latn": "Scottish Gaelic",
+  "srd_Latn": "Sardinian",
+  "tgl_Latn": "Filipino",
+  "tsn_Latn": "Tswana",
+  "tpi_Latn": "Tok Pisin",
+  "ita_Latn": "Italian",
+  "war_Latn": "Waray",
+  "kac_Latn": "Kachin",
+  "nob_Latn": "Norwegian Bokmål",
+  "bem_Latn": "Bemba",
+  "sot_Latn": "Southern Sotho",
+  "run_Latn": "Rundi",
+  "ilo_Latn": "Iloko",
+  "tso_Latn": "Tsonga",
+  "arb_Latn": "Standard Arabic (Latin)",
+  "ceb_Latn": "Cebuano",
+  "kon_Latn": "Kongo",
+  "gaz_Latn": "West Central Oromo",
+  "fij_Latn": "Fijian",
+  "deu_Latn": "German",
+  "ind_Latn": "Indonesian",
+  "lin_Latn": "Lingala",
+  "nno_Latn": "Norwegian Nynorsk",
+  "som_Latn": "Somali",
+  "zul_Latn": "Zulu",
+  "uzn_Latn": "Northern Uzbek",
+  "lua_Latn": "Luba-Lulua",
+  "fin_Latn": "Finnish",
+  "ssw_Latn": "Swati",
+  "nya_Latn": "Nyanja",
+  "zsm_Latn": "Standard Malay",
+  "kin_Latn": "Kinyarwanda",
+  "min_Latn": "Minangkabau (Latin)",
+  "kor_Hang": "Korean",
+  "sna_Latn": "Shona",
+  "ban_Latn": "Balinese",
+  "eus_Latn": "Basque",
+  "bug_Latn": "Buginese",
+  "xho_Latn": "Xhosa",
+  "bjn_Latn": "Banjar (Latin)",
+  "dan_Latn": "Danish",
+  "luo_Latn": "Luo (Kenya and Tanzania)",
+  "jav_Latn": "Javanese",
+  "sun_Latn": "Sundanese",
+  "lug_Latn": "Ganda",
+  "eng_Latn": "English",
+  "swh_Latn": "Swahili",
+  "pag_Latn": "Pangasinan",
+  "swe_Latn": "Swedish",
+  "jpn_Jpan": "Japanese",
+  "hat_Latn": "Haitian Creole",
+  "zho_Hans": "Chinese (Simplified)",
+  "zho_Hant": "Chinese (Traditional)",
+  "yue_Hant": "Cantonese"
+ }
+}

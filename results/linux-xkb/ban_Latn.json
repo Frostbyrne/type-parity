@@ -1,0 +1,46 @@
+{
+ "code": "ban_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "id",
+  "cov_letters": 0.99712,
+  "cov_letters_core": 0.997169,
+  "cov_all": 0.99719,
+  "kpc": 1.028,
+  "untypeable": [
+   [
+    "́",
+    347
+   ],
+   [
+    "̈",
+    3
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "̧",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(bepo)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.023,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "id(javanese)",
+  "id(melayu-phonetic)",
+  "id(melayu-phoneticx)",
+  "id(pegon-phonetic)"
+ ]
+}

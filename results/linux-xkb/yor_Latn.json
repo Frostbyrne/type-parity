@@ -1,0 +1,49 @@
+{
+ "code": "yor_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ng(yoruba)",
+  "cov_letters": 0.799137,
+  "cov_letters_core": 0.799168,
+  "cov_all": 0.803184,
+  "kpc": 0.9523,
+  "untypeable": [
+   [
+    "́",
+    13433
+   ],
+   [
+    "̀",
+    12093
+   ],
+   [
+    "̨",
+    11
+   ],
+   [
+    "̈",
+    4
+   ],
+   [
+    "̣",
+    2
+   ],
+   [
+    "̂",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(bepo_afnor)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1827,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

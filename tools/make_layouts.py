@@ -48,22 +48,21 @@ def main(codes):
         f = f'results/linux-xkb/{code}.json'
         if not os.path.exists(f): continue
         r = json.load(open(f))
-        best = r['native'] if r.get('native') and r['native']['cov_letters'] >= (r['any']['cov_letters'] - 0.02) else r['any']
+        best = r['native'] if r.get('native') else r['any']
         if not [1 for ch, n in best['untypeable'] if unicodedata.category(ch)[0] in 'LM' and n >= 5]: continue
         lay = best['layout']; m = re.match(r'([\w-]+)(?:\(([^)]*)\))?', lay); layout, variant = m.group(1), m.group(2) or ''
         prod = {s: (c if isinstance(c, (int, float)) else c[0]) for s, c in X.load_layout(layout, variant).items()}
         levels = base_levels(layout, variant)
         l1 = level1_chars(levels)
         slots = {}
-        for it in range(4):
+        for it in range(10):
             ev = X.evaluate(code, {**prod, **extra(slots)})
             miss = [(ch, n) for ch, n in ev['untypeable'] if unicodedata.category(ch)[0] in 'LM' and n >= 5]
             if not miss: break
             already = {c for v in slots.values() for c in v if c}
             new = [(c, n) for c, n in miss if c not in already]
             if not new: break
-            more, unplaced = assign(new, {k: v for k, v in l1.items() if k not in slots})
-            slots.update(more)
+            slots, unplaced = assign(new, l1, slots)
         ev = X.evaluate(code, {**prod, **extra(slots)})
         name = code.lower()
         path = f'{OUT}/{code}.xkb'

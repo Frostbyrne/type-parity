@@ -1,0 +1,43 @@
+{
+ "code": "tgl_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ph",
+  "cov_letters": 0.999956,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999957,
+  "kpc": 1.0279,
+  "untypeable": [
+   [
+    "̈",
+    4
+   ],
+   [
+    "ƒ",
+    1
+   ],
+   [
+    "̊",
+    1
+   ]
+  ],
+  "n_native_layouts": 5
+ },
+ "any": {
+  "layout": "fr(bepo)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0251,
+  "untypeable": [],
+  "n_native_layouts": 5
+ },
+ "native_excluded_by_script": [
+  "ph(capewell-dvorak-bay)",
+  "ph(capewell-qwerf2k6-bay)",
+  "ph(colemak-bay)",
+  "ph(dvorak-bay)",
+  "ph(qwerty-bay)"
+ ]
+}

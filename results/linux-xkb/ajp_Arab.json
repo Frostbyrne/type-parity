@@ -1,0 +1,34 @@
+{
+ "code": "ajp_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ara(azerty)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999978,
+  "kpc": 1.0086,
+  "untypeable": [
+   [
+    "۔",
+    2
+   ]
+  ],
+  "n_native_layouts": 12
+ },
+ "any": {
+  "layout": "ara(azerty)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999978,
+  "kpc": 1.0086,
+  "untypeable": [
+   [
+    "۔",
+    2
+   ]
+  ],
+  "n_native_layouts": 12
+ },
+ "native_excluded_by_script": []
+}

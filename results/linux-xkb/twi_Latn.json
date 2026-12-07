@@ -1,0 +1,58 @@
+{
+ "code": "twi_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "gh(akan)",
+  "cov_letters": 0.999206,
+  "cov_letters_core": 0.999287,
+  "cov_all": 0.999227,
+  "kpc": 1.0328,
+  "untypeable": [
+   [
+    "ↄ",
+    63
+   ],
+   [
+    "́",
+    8
+   ],
+   [
+    "̈",
+    4
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ml(us-intl)",
+  "cov_letters": 0.999357,
+  "cov_letters_core": 0.999367,
+  "cov_all": 0.999376,
+  "kpc": 1.1285,
+  "untypeable": [
+   [
+    "ↄ",
+    63
+   ],
+   [
+    "ł",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

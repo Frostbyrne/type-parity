@@ -1,0 +1,25 @@
+{
+ "code": "mos_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "tg",
+  "cov_letters": 0.99997,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999972,
+  "kpc": 1.1126,
+  "untypeable": [
+   [
+    "̆",
+    2
+   ],
+   [
+    "̧",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

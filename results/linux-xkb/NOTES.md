@@ -97,9 +97,9 @@ This is BENCH v1 plus the coordinator corrections.
   on `cov_letters`, and the DP is skipped when the bound or a kpc lower bound can't beat the incumbent.
 - **IME languages** (`zho_Hans`, `zho_Hant`, `yue_Hant`, `jpn_Jpan`, `kor_Hang`, `amh_Ethi`, `tir_Ethi`) carry
   `"ime_required": true`, and SUMMARY_xkb.md leaves them out of its counts. On Linux these languages are typed with
-  IBus or Fcitx (pinyin, anthy/mozc, hangul, m17n Ethiopic), which XKB does not model. Under NFD, Hangul syllables
-  become conjoining jamo (U+11xx), while xkb `Hangul_*` keysyms produce compatibility jamo (U+31xx), so `kr` covers
-  nothing.
+  IBus or Fcitx (pinyin, anthy/mozc, hangul, m17n Ethiopic), which XKB does not model. The xkb `kr` layouts are
+  US QWERTY plus Hangul/Hanja toggle keys and produce no jamo. They fail the script filter, so `kor_Hang` has no native
+  layout. `jp(kana)` covers kana only (Han is untypeable), and `et` covers only the bare Ethiopic consonants.
 
 ## Output files
 - `<code>.json` follows the BENCH schema plus `ime_required` (top level) and `cov_letters_core` in each block.
@@ -107,6 +107,12 @@ This is BENCH v1 plus the coordinator corrections.
   its number of dead keys.
 - `_meta.txt` is JSON despite its extension, kept so it doesn't match `*.json` globs. It holds the sanity-check
   results and Compose counts that `--summary` reads.
+
+## Corpus observations
+- `aka_Latn` and `twi_Latn` use U+2184/U+2183 (LATIN SMALL/CAPITAL REVERSED C) in places where `ɔ`/`Ɔ` is meant.
+  No layout produces these characters, so they cap coverage (aka 0.994). This is corpus noise, not a layout gap.
+- `fr(afnor)`, `fr(bepo*)`, `fr(bre)`, `cz`, `hu` and `ie(UnicodeExpert)` often win "any" for Latin-script languages
+  that have no native layout. They carry many dead keys (dead_belowdot, dead_hook, dead_stroke and others).
 
 ## Known limitations
 - Only one group, the layout itself, is modeled. Real users usually add `us` as a second group; that is outside the

@@ -1,0 +1,61 @@
+{
+ "code": "bjn_Arab",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "id(melayu-phoneticx)",
+  "cov_letters": 0.98987,
+  "cov_letters_core": 0.989879,
+  "cov_all": 0.990246,
+  "kpc": 1.0866,
+  "untypeable": [
+   [
+    "ڬ",
+    904
+   ],
+   [
+    "ۑ",
+    61
+   ],
+   [
+    "ݞ",
+    51
+   ],
+   [
+    "ۜ",
+    1
+   ]
+  ],
+  "n_native_layouts": 5
+ },
+ "any": {
+  "layout": "id(melayu-phoneticx)",
+  "cov_letters": 0.98987,
+  "cov_letters_core": 0.989879,
+  "cov_all": 0.990246,
+  "kpc": 1.0866,
+  "untypeable": [
+   [
+    "ڬ",
+    904
+   ],
+   [
+    "ۑ",
+    61
+   ],
+   [
+    "ݞ",
+    51
+   ],
+   [
+    "ۜ",
+    1
+   ]
+  ],
+  "n_native_layouts": 5
+ },
+ "native_excluded_by_script": [
+  "id",
+  "id(javanese)"
+ ]
+}

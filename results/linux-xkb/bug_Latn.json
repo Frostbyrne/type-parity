@@ -1,0 +1,58 @@
+{
+ "code": "bug_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "id",
+  "cov_letters": 0.971394,
+  "cov_letters_core": 0.971444,
+  "cov_all": 0.972572,
+  "kpc": 1.0298,
+  "untypeable": [
+   [
+    "́",
+    2932
+   ],
+   [
+    "̀",
+    440
+   ],
+   [
+    "̈",
+    2
+   ],
+   [
+    "̃",
+    1
+   ],
+   [
+    "̄",
+    1
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0001,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "id(javanese)",
+  "id(melayu-phonetic)",
+  "id(melayu-phoneticx)",
+  "id(pegon-phonetic)"
+ ]
+}

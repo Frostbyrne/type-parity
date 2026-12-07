@@ -1,0 +1,80 @@
+{
+ "code": "yue_Hant",
+ "platform": "linux-xkb",
+ "ime_required": true,
+ "native": null,
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 0.000704,
+  "cov_letters_core": 0.000653,
+  "cov_all": 0.00727,
+  "kpc": 1.5287,
+  "untypeable": [
+   [
+    "的",
+    1440
+   ],
+   [
+    "。",
+    1139
+   ],
+   [
+    "在",
+    461
+   ],
+   [
+    "一",
+    394
+   ],
+   [
+    "是",
+    367
+   ],
+   [
+    "和",
+    355
+   ],
+   [
+    "有",
+    334
+   ],
+   [
+    "人",
+    288
+   ],
+   [
+    "為",
+    239
+   ],
+   [
+    "國",
+    217
+   ],
+   [
+    "地",
+    216
+   ],
+   [
+    "大",
+    213
+   ],
+   [
+    "以",
+    201
+   ],
+   [
+    "個",
+    200
+   ],
+   [
+    "中",
+    197
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": [
+  "cn",
+  "cn(altgr-pinyin)"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "code": "gla_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "gb(gla)",
+  "cov_letters": 0.999993,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999993,
+  "kpc": 1.0434,
+  "untypeable": [
+   [
+    "̦",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(afnor)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0226,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}
