@@ -1,0 +1,74 @@
+{
+ "code": "hrv_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": {
+  "layout": "hr-t-k0-android-600dpi",
+  "cov_letters": 0.999868,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999872,
+  "kpc": 1.0602,
+  "untypeable": [
+   [
+    "á",
+    4
+   ],
+   [
+    "ö",
+    2
+   ],
+   [
+    "ó",
+    2
+   ],
+   [
+    "é",
+    2
+   ],
+   [
+    "ğ",
+    1
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "ú",
+    1
+   ],
+   [
+    "í",
+    1
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "eo-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0619,
+  "untypeable": [],
+  "n_native_layouts": 3
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 109284,
+  "n_letters": 106294,
+  "n_letters_core": 106268,
+  "ignored_top": [
+   [
+    "„",
+    19
+   ],
+   [
+    "​",
+    4
+   ]
+  ],
+  "n_ignored": 23
+ }
+}

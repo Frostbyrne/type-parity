@@ -1,0 +1,99 @@
+{
+ "code": "sin_Sinh",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "si-t-k0-windows-legacy",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999936,
+  "kpc": 1.1297,
+  "untypeable": [
+   [
+    "‌",
+    5
+   ],
+   [
+    "[",
+    1
+   ],
+   [
+    "]",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "si-t-k0-windows-legacy",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999936,
+  "kpc": 1.1297,
+  "untypeable": [
+   [
+    "‌",
+    5
+   ],
+   [
+    "[",
+    1
+   ],
+   [
+    "]",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Sinh",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 110064,
+  "n_letters": 106087,
+  "n_letters_core": 106081,
+  "ignored_top": [
+   [
+    "S",
+    26
+   ],
+   [
+    "A",
+    19
+   ],
+   [
+    "P",
+    17
+   ],
+   [
+    "N",
+    16
+   ],
+   [
+    "I",
+    16
+   ],
+   [
+    "“",
+    16
+   ],
+   [
+    "e",
+    14
+   ],
+   [
+    "i",
+    11
+   ],
+   [
+    "o",
+    11
+   ],
+   [
+    "r",
+    11
+   ]
+  ],
+  "n_ignored": 337
+ }
+}

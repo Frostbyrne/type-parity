@@ -1,0 +1,102 @@
+{
+ "code": "asm_Beng",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "bn-t-k0-osx-qwerty",
+  "cov_letters": 0.893871,
+  "cov_letters_core": 0.893869,
+  "cov_all": 0.896399,
+  "kpc": 1.1923,
+  "untypeable": [
+   [
+    "ৰ",
+    9935
+   ],
+   [
+    "ৱ",
+    1153
+   ],
+   [
+    "৷",
+    99
+   ],
+   [
+    "“",
+    14
+   ],
+   [
+    "”",
+    12
+   ],
+   [
+    "‌",
+    6
+   ],
+   [
+    "ʼ",
+    6
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Beng",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 108387,
+  "n_letters": 104533,
+  "n_letters_core": 104531,
+  "ignored_top": [
+   [
+    "S",
+    26
+   ],
+   [
+    "i",
+    18
+   ],
+   [
+    "A",
+    18
+   ],
+   [
+    "U",
+    16
+   ],
+   [
+    "N",
+    13
+   ],
+   [
+    "T",
+    13
+   ],
+   [
+    "e",
+    13
+   ],
+   [
+    "M",
+    12
+   ],
+   [
+    "P",
+    12
+   ],
+   [
+    "a",
+    11
+   ]
+  ],
+  "n_ignored": 328
+ }
+}

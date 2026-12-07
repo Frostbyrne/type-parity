@@ -1,0 +1,73 @@
+{
+ "code": "kat_Geor",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "ka-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0584,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ka-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0584,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Geor",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 126239,
+  "n_letters": 122570,
+  "n_letters_core": 122570,
+  "ignored_top": [
+   [
+    "i",
+    44
+   ],
+   [
+    "e",
+    40
+   ],
+   [
+    "o",
+    32
+   ],
+   [
+    "r",
+    31
+   ],
+   [
+    "a",
+    30
+   ],
+   [
+    "n",
+    27
+   ],
+   [
+    "s",
+    26
+   ],
+   [
+    "S",
+    25
+   ],
+   [
+    "A",
+    22
+   ],
+   [
+    "t",
+    19
+   ]
+  ],
+  "n_ignored": 592
+ }
+}

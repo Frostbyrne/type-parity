@@ -1,0 +1,36 @@
+{
+ "code": "srp_Cyrl",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "me(cyrillicalternatequotes)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0236,
+  "untypeable": [],
+  "n_native_layouts": 7
+ },
+ "any": {
+  "layout": "me(cyrillicalternatequotes)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0236,
+  "untypeable": [],
+  "n_native_layouts": 7
+ },
+ "native_excluded_by_script": [
+  "me",
+  "me(latinalternatequotes)",
+  "me(latinunicode)",
+  "me(latinunicodeyz)",
+  "me(latinyz)",
+  "rs(latin)",
+  "rs(latinalternatequotes)",
+  "rs(latinunicode)",
+  "rs(latinunicodeyz)",
+  "rs(latinyz)",
+  "us(hbs)"
+ ]
+}

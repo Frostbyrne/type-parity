@@ -1,0 +1,74 @@
+{
+ "code": "twi_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cy-t-k0-osx",
+  "cov_letters": 0.999317,
+  "cov_letters_core": 0.999317,
+  "cov_all": 0.999308,
+  "kpc": 1.3073,
+  "untypeable": [
+   [
+    "ↄ",
+    63
+   ],
+   [
+    "̶",
+    5
+   ],
+   [
+    "¥",
+    3
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 102567,
+  "n_letters": 99529,
+  "n_letters_core": 99519,
+  "ignored_top": [
+   [
+    "ͻ",
+    46
+   ],
+   [
+    "ԑ",
+    34
+   ],
+   [
+    "ε",
+    11
+   ],
+   [
+    "Ͻ",
+    9
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "Ԑ",
+    2
+   ],
+   [
+    "ℇ",
+    1
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 107
+ }
+}

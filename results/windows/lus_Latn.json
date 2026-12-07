@@ -1,0 +1,46 @@
+{
+ "code": "lus_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "en-IN-t-k0-windows",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0369,
+  "untypeable": [
+   [
+    "ş",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 117819,
+  "n_letters": 114849,
+  "n_letters_core": 114838,
+  "ignored_top": [
+   [
+    "¥",
+    3
+   ],
+   [
+    "…",
+    2
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 8
+ }
+}

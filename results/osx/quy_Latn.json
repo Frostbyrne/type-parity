@@ -1,0 +1,29 @@
+{
+ "code": "quy_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ga-t-k0-osx-extended",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0346,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 125197,
+  "n_letters": 121995,
+  "n_letters_core": 121988,
+  "ignored_top": [
+   [
+    "²",
+    2
+   ]
+  ],
+  "n_ignored": 2
+ }
+}

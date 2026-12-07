@@ -1,0 +1,123 @@
+{
+ "code": "ben_Beng",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "bn-t-k0-osx-qwerty",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999802,
+  "kpc": 1.1392,
+  "untypeable": [
+   [
+    "‌",
+    9
+   ],
+   [
+    "“",
+    7
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "°",
+    1
+   ],
+   [
+    "৷",
+    1
+   ],
+   [
+    "ৰ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "bn-t-k0-osx-qwerty",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999802,
+  "kpc": 1.1392,
+  "untypeable": [
+   [
+    "‌",
+    9
+   ],
+   [
+    "“",
+    7
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "°",
+    1
+   ],
+   [
+    "৷",
+    1
+   ],
+   [
+    "ৰ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Beng",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 110987,
+  "n_letters": 107675,
+  "n_letters_core": 107671,
+  "ignored_top": [
+   [
+    "A",
+    17
+   ],
+   [
+    "a",
+    16
+   ],
+   [
+    "S",
+    15
+   ],
+   [
+    "T",
+    11
+   ],
+   [
+    "P",
+    10
+   ],
+   [
+    "I",
+    10
+   ],
+   [
+    "C",
+    9
+   ],
+   [
+    "M",
+    9
+   ],
+   [
+    "N",
+    9
+   ],
+   [
+    "p",
+    8
+   ]
+  ],
+  "n_ignored": 243
+ }
+}

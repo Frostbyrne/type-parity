@@ -1,0 +1,99 @@
+{
+ "code": "lao_Laoo",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "lo-t-k0-windows",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999975,
+  "kpc": 1.0367,
+  "untypeable": [
+   [
+    "[",
+    1
+   ],
+   [
+    "]",
+    1
+   ],
+   [
+    "~",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "lo-t-k0-windows",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999975,
+  "kpc": 1.0367,
+  "untypeable": [
+   [
+    "[",
+    1
+   ],
+   [
+    "]",
+    1
+   ],
+   [
+    "~",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Laoo",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 117659,
+  "n_letters": 115138,
+  "n_letters_core": 115134,
+  "ignored_top": [
+   [
+    "a",
+    697
+   ],
+   [
+    "e",
+    482
+   ],
+   [
+    "n",
+    467
+   ],
+   [
+    "i",
+    409
+   ],
+   [
+    "r",
+    391
+   ],
+   [
+    "o",
+    380
+   ],
+   [
+    "s",
+    295
+   ],
+   [
+    "l",
+    263
+   ],
+   [
+    "t",
+    253
+   ],
+   [
+    "h",
+    211
+   ]
+  ],
+  "n_ignored": 6456
+ }
+}

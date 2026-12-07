@@ -1,0 +1,131 @@
+{
+ "code": "mal_Mlym",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "ml-t-k0-osx",
+  "cov_letters": 0.999595,
+  "cov_letters_core": 0.999595,
+  "cov_all": 0.996142,
+  "kpc": 1.2412,
+  "untypeable": [
+   [
+    "‌",
+    302
+   ],
+   [
+    "‍",
+    147
+   ],
+   [
+    "ൗ",
+    53
+   ],
+   [
+    "“",
+    6
+   ],
+   [
+    "”",
+    6
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "–",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "ml-t-k0-osx",
+  "cov_letters": 0.999595,
+  "cov_letters_core": 0.999595,
+  "cov_all": 0.996142,
+  "kpc": 1.2412,
+  "untypeable": [
+   [
+    "‌",
+    302
+   ],
+   [
+    "‍",
+    147
+   ],
+   [
+    "ൗ",
+    53
+   ],
+   [
+    "“",
+    6
+   ],
+   [
+    "”",
+    6
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "–",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Mlym",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 134276,
+  "n_letters": 130738,
+  "n_letters_core": 130737,
+  "ignored_top": [
+   [
+    "m",
+    13
+   ],
+   [
+    "M",
+    9
+   ],
+   [
+    "I",
+    9
+   ],
+   [
+    "S",
+    7
+   ],
+   [
+    "p",
+    6
+   ],
+   [
+    "A",
+    5
+   ],
+   [
+    "U",
+    5
+   ],
+   [
+    "C",
+    5
+   ],
+   [
+    "i",
+    4
+   ],
+   [
+    "a",
+    4
+   ]
+  ],
+  "n_ignored": 120
+ }
+}

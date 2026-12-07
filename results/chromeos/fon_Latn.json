@@ -1,0 +1,118 @@
+{
+ "code": "fon_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fi-t-k0-chromeos",
+  "cov_letters": 0.825881,
+  "cov_letters_core": 0.825917,
+  "cov_all": 0.830115,
+  "kpc": 1.2748,
+  "untypeable": [
+   [
+    "ɔ",
+    7779
+   ],
+   [
+    "ɛ",
+    5566
+   ],
+   [
+    "ɖ",
+    3675
+   ],
+   [
+    "Ɖ",
+    104
+   ],
+   [
+    "Ɛ",
+    4
+   ],
+   [
+    "Ɔ",
+    2
+   ],
+   [
+    "̠",
+    1
+   ],
+   [
+    "̰",
+    1
+   ],
+   [
+    "ɑ",
+    1
+   ],
+   [
+    "ᴐ",
+    1
+   ],
+   [
+    "̵",
+    1
+   ],
+   [
+    "º",
+    1
+   ],
+   [
+    "ṵ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 100874,
+  "n_letters": 98421,
+  "n_letters_core": 98367,
+  "ignored_top": [
+   [
+    "‚",
+    533
+   ],
+   [
+    "’",
+    35
+   ],
+   [
+    "“",
+    33
+   ],
+   [
+    "”",
+    31
+   ],
+   [
+    "‘",
+    23
+   ],
+   [
+    "—",
+    5
+   ],
+   [
+    "«",
+    3
+   ],
+   [
+    "»",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "έ",
+    2
+   ]
+  ],
+  "n_ignored": 677
+ }
+}

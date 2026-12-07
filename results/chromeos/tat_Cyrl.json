@@ -1,0 +1,102 @@
+{
+ "code": "tat_Cyrl",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "mn-t-k0-chromeos",
+  "cov_letters": 0.918584,
+  "cov_letters_core": 0.918581,
+  "cov_all": 0.920697,
+  "kpc": 1.0505,
+  "untypeable": [
+   [
+    "ә",
+    6789
+   ],
+   [
+    "ң",
+    1070
+   ],
+   [
+    "һ",
+    711
+   ],
+   [
+    "җ",
+    417
+   ],
+   [
+    "Ә",
+    38
+   ],
+   [
+    "Җ",
+    24
+   ],
+   [
+    "Һ",
+    23
+   ],
+   [
+    ";",
+    12
+   ],
+   [
+    "/",
+    9
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 114662,
+  "n_letters": 111428,
+  "n_letters_core": 111424,
+  "ignored_top": [
+   [
+    "i",
+    47
+   ],
+   [
+    "e",
+    43
+   ],
+   [
+    "o",
+    41
+   ],
+   [
+    "a",
+    39
+   ],
+   [
+    "s",
+    31
+   ],
+   [
+    "n",
+    30
+   ],
+   [
+    "r",
+    27
+   ],
+   [
+    "t",
+    26
+   ],
+   [
+    "S",
+    23
+   ],
+   [
+    "l",
+    23
+   ]
+  ],
+  "n_ignored": 661
+ }
+}

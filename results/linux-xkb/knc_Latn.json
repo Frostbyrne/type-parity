@@ -1,0 +1,21 @@
+{
+ "code": "knc_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cm(mmuock)",
+  "cov_letters": 0.983541,
+  "cov_letters_core": 0.98354,
+  "cov_all": 0.983988,
+  "kpc": 1.1275,
+  "untypeable": [
+   [
+    "ə",
+    1863
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

@@ -1,0 +1,91 @@
+{
+ "code": "bul_Cyrl",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "bg-t-k0-osx",
+  "cov_letters": 0.999964,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999948,
+  "kpc": 1.0236,
+  "untypeable": [
+   [
+    "ѝ",
+    4
+   ],
+   [
+    "'",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "bg-t-k0-osx",
+  "cov_letters": 0.999964,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999948,
+  "kpc": 1.0236,
+  "untypeable": [
+   [
+    "ѝ",
+    4
+   ],
+   [
+    "'",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 115973,
+  "n_letters": 112178,
+  "n_letters_core": 112174,
+  "ignored_top": [
+   [
+    "o",
+    41
+   ],
+   [
+    "i",
+    40
+   ],
+   [
+    "e",
+    37
+   ],
+   [
+    "a",
+    33
+   ],
+   [
+    "r",
+    28
+   ],
+   [
+    "s",
+    25
+   ],
+   [
+    "S",
+    24
+   ],
+   [
+    "t",
+    24
+   ],
+   [
+    "n",
+    18
+   ],
+   [
+    "p",
+    18
+   ]
+  ],
+  "n_ignored": 588
+ }
+}

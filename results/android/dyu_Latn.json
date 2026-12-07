@@ -1,0 +1,41 @@
+{
+ "code": "dyu_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "et-t-k0-android-600dpi",
+  "cov_letters": 0.995899,
+  "cov_letters_core": 0.995898,
+  "cov_all": 0.996013,
+  "kpc": 1.104,
+  "untypeable": [
+   [
+    "ɔ",
+    250
+   ],
+   [
+    "ɛ",
+    153
+   ],
+   [
+    "ɲ",
+    27
+   ],
+   [
+    "Ɔ",
+    5
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 109111,
+  "n_letters": 106073,
+  "n_letters_core": 106058,
+  "ignored_top": [],
+  "n_ignored": 0
+ }
+}

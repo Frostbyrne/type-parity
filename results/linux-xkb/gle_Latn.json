@@ -1,0 +1,33 @@
+{
+ "code": "gle_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ie(CloGaelach)",
+  "cov_letters": 0.999977,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999978,
+  "kpc": 1.028,
+  "untypeable": [
+   [
+    "̆",
+    2
+   ],
+   [
+    "ł",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "hu",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9586,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

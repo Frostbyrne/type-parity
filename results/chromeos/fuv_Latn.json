@@ -1,0 +1,66 @@
+{
+ "code": "fuv_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fi-t-k0-chromeos",
+  "cov_letters": 0.999969,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.99997,
+  "kpc": 1.1011,
+  "untypeable": [
+   [
+    "ƴ",
+    3
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 99594,
+  "n_letters": 96894,
+  "n_letters_core": 96871,
+  "ignored_top": [
+   [
+    "’",
+    184
+   ],
+   [
+    "“",
+    57
+   ],
+   [
+    "”",
+    52
+   ],
+   [
+    "‘",
+    7
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 307
+ }
+}

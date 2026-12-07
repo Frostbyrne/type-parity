@@ -1,0 +1,65 @@
+{
+ "code": "zul_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ro-t-k0-chromeos",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0271,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 132552,
+  "n_letters": 128969,
+  "n_letters_core": 128954,
+  "ignored_top": [
+   [
+    "“",
+    40
+   ],
+   [
+    "”",
+    39
+   ],
+   [
+    "—",
+    11
+   ],
+   [
+    "–",
+    8
+   ],
+   [
+    "’",
+    4
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "‘",
+    2
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "…",
+    1
+   ],
+   [
+    "¾",
+    1
+   ]
+  ],
+  "n_ignored": 113
+ }
+}

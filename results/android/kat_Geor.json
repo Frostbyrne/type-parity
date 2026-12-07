@@ -1,0 +1,131 @@
+{
+ "code": "kat_Geor",
+ "platform": "android",
+ "ime_required": false,
+ "native": {
+  "layout": "ka-t-k0-android-600dpi",
+  "cov_letters": 0.943208,
+  "cov_letters_core": 0.943208,
+  "cov_all": 0.944812,
+  "kpc": 1.0067,
+  "untypeable": [
+   [
+    "თ",
+    3083
+   ],
+   [
+    "შ",
+    2114
+   ],
+   [
+    "ძ",
+    589
+   ],
+   [
+    "ღ",
+    535
+   ],
+   [
+    "ჩ",
+    476
+   ],
+   [
+    "ჭ",
+    115
+   ],
+   [
+    "ჟ",
+    49
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "ka-t-k0-android-600dpi",
+  "cov_letters": 0.943208,
+  "cov_letters_core": 0.943208,
+  "cov_all": 0.944812,
+  "kpc": 1.0067,
+  "untypeable": [
+   [
+    "თ",
+    3083
+   ],
+   [
+    "შ",
+    2114
+   ],
+   [
+    "ძ",
+    589
+   ],
+   [
+    "ღ",
+    535
+   ],
+   [
+    "ჩ",
+    476
+   ],
+   [
+    "ჭ",
+    115
+   ],
+   [
+    "ჟ",
+    49
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "counting": {
+  "script": "Geor",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 126133,
+  "n_letters": 122570,
+  "n_letters_core": 122570,
+  "ignored_top": [
+   [
+    "„",
+    110
+   ],
+   [
+    "i",
+    44
+   ],
+   [
+    "e",
+    40
+   ],
+   [
+    "o",
+    32
+   ],
+   [
+    "r",
+    31
+   ],
+   [
+    "a",
+    30
+   ],
+   [
+    "n",
+    27
+   ],
+   [
+    "s",
+    26
+   ],
+   [
+    "S",
+    25
+   ],
+   [
+    "A",
+    22
+   ]
+  ],
+  "n_ignored": 698
+ }
+}

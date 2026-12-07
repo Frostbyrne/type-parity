@@ -1,0 +1,24 @@
+{
+ "code": "mal_Mlym",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "in(mal_enhanced)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1341,
+  "untypeable": [],
+  "n_native_layouts": 4
+ },
+ "any": {
+  "layout": "in(mal_enhanced)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1341,
+  "untypeable": [],
+  "n_native_layouts": 4
+ },
+ "native_excluded_by_script": []
+}

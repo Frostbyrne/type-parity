@@ -1,0 +1,65 @@
+{
+ "code": "tzm_Tfng",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "tmh-t-k0-windows-extended",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0373,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Tfng",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 95140,
+  "n_letters": 92469,
+  "n_letters_core": 92465,
+  "ignored_top": [
+   [
+    "“",
+    51
+   ],
+   [
+    "”",
+    51
+   ],
+   [
+    "a",
+    25
+   ],
+   [
+    "n",
+    15
+   ],
+   [
+    "h",
+    15
+   ],
+   [
+    "r",
+    14
+   ],
+   [
+    "e",
+    13
+   ],
+   [
+    "s",
+    12
+   ],
+   [
+    "i",
+    11
+   ],
+   [
+    "o",
+    10
+   ]
+  ],
+  "n_ignored": 348
+ }
+}

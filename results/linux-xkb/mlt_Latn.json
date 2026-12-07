@@ -1,0 +1,29 @@
+{
+ "code": "mlt_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "mt(alt-gb)",
+  "cov_letters": 0.999984,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999985,
+  "kpc": 1.0612,
+  "untypeable": [
+   [
+    "̆",
+    2
+   ]
+  ],
+  "n_native_layouts": 4
+ },
+ "any": {
+  "layout": "me(latinyz)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0742,
+  "untypeable": [],
+  "n_native_layouts": 4
+ },
+ "native_excluded_by_script": []
+}

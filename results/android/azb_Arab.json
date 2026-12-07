@@ -1,0 +1,114 @@
+{
+ "code": "azb_Arab",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ar-t-k0-android-600dpi",
+  "cov_letters": 0.870295,
+  "cov_letters_core": 0.870299,
+  "cov_all": 0.871482,
+  "kpc": 1.0731,
+  "untypeable": [
+   [
+    "ی",
+    12566
+   ],
+   [
+    "۱",
+    59
+   ],
+   [
+    "۰",
+    49
+   ],
+   [
+    "۲",
+    24
+   ],
+   [
+    "۹",
+    20
+   ],
+   [
+    "۷",
+    20
+   ],
+   [
+    "۸",
+    19
+   ],
+   [
+    "۵",
+    17
+   ],
+   [
+    "۶",
+    15
+   ],
+   [
+    "۳",
+    8
+   ],
+   [
+    "۴",
+    7
+   ],
+   [
+    "ۆ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 99636,
+  "n_letters": 96889,
+  "n_letters_core": 96884,
+  "ignored_top": [
+   [
+    "S",
+    14
+   ],
+   [
+    "P",
+    8
+   ],
+   [
+    "r",
+    8
+   ],
+   [
+    "T",
+    7
+   ],
+   [
+    "C",
+    7
+   ],
+   [
+    "N",
+    7
+   ],
+   [
+    "⁣",
+    7
+   ],
+   [
+    "A",
+    7
+   ],
+   [
+    "s",
+    7
+   ],
+   [
+    "i",
+    7
+   ]
+  ],
+  "n_ignored": 178
+ }
+}

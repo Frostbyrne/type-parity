@@ -1,0 +1,71 @@
+{
+ "code": "nld_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": {
+  "layout": "nl-BE-t-k0-chromeos",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0373,
+  "untypeable": [
+   [
+    "ĳ",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fi-t-k0-chromeos",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0278,
+  "untypeable": [
+   [
+    "ĳ",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 124634,
+  "n_letters": 121796,
+  "n_letters_core": 121774,
+  "ignored_top": [
+   [
+    "—",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "²",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 11
+ }
+}

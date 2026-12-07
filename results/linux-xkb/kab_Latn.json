@@ -1,0 +1,26 @@
+{
+ "code": "kab_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "dz(qwerty-us-deadkeys)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0848,
+  "untypeable": [],
+  "n_native_layouts": 4
+ },
+ "any": {
+  "layout": "dz(qwerty-us-deadkeys)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0848,
+  "untypeable": [],
+  "n_native_layouts": 4
+ },
+ "native_excluded_by_script": [
+  "dz(ber)"
+ ]
+}

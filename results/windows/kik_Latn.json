@@ -1,0 +1,62 @@
+{
+ "code": "kik_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "en-IN-t-k0-windows",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.6853,
+  "untypeable": [
+   [
+    "ş",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 130110,
+  "n_letters": 126888,
+  "n_letters_core": 126873,
+  "ignored_top": [
+   [
+    "’",
+    22
+   ],
+   [
+    "”",
+    18
+   ],
+   [
+    "“",
+    18
+   ],
+   [
+    "…",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "‘",
+    2
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 68
+ }
+}

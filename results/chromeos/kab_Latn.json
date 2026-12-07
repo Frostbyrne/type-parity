@@ -1,0 +1,78 @@
+{
+ "code": "kab_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "hr-t-k0-chromeos",
+  "cov_letters": 0.97989,
+  "cov_letters_core": 0.979887,
+  "cov_all": 0.980666,
+  "kpc": 1.0961,
+  "untypeable": [
+   [
+    "ɣ",
+    1606
+   ],
+   [
+    "ɛ",
+    467
+   ],
+   [
+    "Ɛ",
+    13
+   ],
+   [
+    "Ɣ",
+    8
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 108307,
+  "n_letters": 104126,
+  "n_letters_core": 104110,
+  "ignored_top": [
+   [
+    "ε",
+    258
+   ],
+   [
+    "Γ",
+    21
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "«",
+    1
+   ],
+   [
+    "»",
+    1
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 289
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "code": "hau_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "ha-t-k0-windows",
+  "cov_letters": 0.999866,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999869,
+  "kpc": 1.0358,
+  "untypeable": [
+   [
+    "á",
+    4
+   ],
+   [
+    "í",
+    2
+   ],
+   [
+    "ó",
+    2
+   ],
+   [
+    "é",
+    2
+   ],
+   [
+    "Ü",
+    1
+   ],
+   [
+    "ü",
+    1
+   ],
+   [
+    "ö",
+    1
+   ],
+   [
+    "ş",
+    1
+   ],
+   [
+    "ă",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ha-t-k0-windows",
+  "cov_letters": 0.999866,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999869,
+  "kpc": 1.0358,
+  "untypeable": [
+   [
+    "á",
+    4
+   ],
+   [
+    "í",
+    2
+   ],
+   [
+    "ó",
+    2
+   ],
+   [
+    "é",
+    2
+   ],
+   [
+    "Ü",
+    1
+   ],
+   [
+    "ü",
+    1
+   ],
+   [
+    "ö",
+    1
+   ],
+   [
+    "ş",
+    1
+   ],
+   [
+    "ă",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 114641,
+  "n_letters": 111748,
+  "n_letters_core": 111728,
+  "ignored_top": [
+   [
+    "’",
+    184
+   ],
+   [
+    "“",
+    77
+   ],
+   [
+    "”",
+    76
+   ],
+   [
+    "‘",
+    34
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "—",
+    2
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 382
+ }
+}

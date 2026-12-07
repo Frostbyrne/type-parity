@@ -1,0 +1,70 @@
+{
+ "code": "tpi_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "en-t-k0-chromeos-colemak",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999993,
+  "kpc": 1.0312,
+  "untypeable": [
+   [
+    "‌",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 137411,
+  "n_letters": 131566,
+  "n_letters_core": 131552,
+  "ignored_top": [
+   [
+    "’",
+    10
+   ],
+   [
+    "—",
+    9
+   ],
+   [
+    "“",
+    9
+   ],
+   [
+    "”",
+    9
+   ],
+   [
+    "‘",
+    8
+   ],
+   [
+    "–",
+    5
+   ],
+   [
+    "…",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ]
+  ],
+  "n_ignored": 61
+ }
+}

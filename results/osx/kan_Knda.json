@@ -1,0 +1,107 @@
+{
+ "code": "kan_Knda",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "kn-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.995632,
+  "kpc": 1.083,
+  "untypeable": [
+   [
+    "‌",
+    458
+   ],
+   [
+    "‍",
+    70
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "kn-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.995632,
+  "kpc": 1.083,
+  "untypeable": [
+   [
+    "‌",
+    458
+   ],
+   [
+    "‍",
+    70
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Knda",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 121331,
+  "n_letters": 118124,
+  "n_letters_core": 118121,
+  "ignored_top": [
+   [
+    "S",
+    24
+   ],
+   [
+    "I",
+    19
+   ],
+   [
+    "N",
+    18
+   ],
+   [
+    "A",
+    15
+   ],
+   [
+    "C",
+    13
+   ],
+   [
+    "U",
+    13
+   ],
+   [
+    "M",
+    13
+   ],
+   [
+    "T",
+    13
+   ],
+   [
+    "a",
+    11
+   ],
+   [
+    "P",
+    11
+   ]
+  ],
+  "n_ignored": 299
+ }
+}

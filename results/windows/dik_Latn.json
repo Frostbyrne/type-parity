@@ -1,0 +1,106 @@
+{
+ "code": "dik_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "tzm-t-k0-windows",
+  "cov_letters": 0.937277,
+  "cov_letters_core": 0.937398,
+  "cov_all": 0.939097,
+  "kpc": 1.2344,
+  "untypeable": [
+   [
+    "ɔ",
+    2486
+   ],
+   [
+    "̈",
+    1527
+   ],
+   [
+    "ŋ",
+    1338
+   ],
+   [
+    "á",
+    6
+   ],
+   [
+    "í",
+    3
+   ],
+   [
+    "ó",
+    3
+   ],
+   [
+    "ğ",
+    1
+   ],
+   [
+    "Ŋ",
+    1
+   ],
+   [
+    "ú",
+    1
+   ],
+   [
+    "ş",
+    1
+   ],
+   [
+    "ă",
+    1
+   ],
+   [
+    "İ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 88156,
+  "n_letters": 85598,
+  "n_letters_core": 85572,
+  "ignored_top": [
+   [
+    "ε",
+    386
+   ],
+   [
+    "…",
+    9
+   ],
+   [
+    "—",
+    5
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "“",
+    2
+   ],
+   [
+    "”",
+    2
+   ],
+   [
+    "​",
+    2
+   ],
+   [
+    "–",
+    1
+   ]
+  ],
+  "n_ignored": 410
+ }
+}

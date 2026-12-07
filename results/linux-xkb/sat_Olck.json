@@ -1,0 +1,38 @@
+{
+ "code": "sat_Olck",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "in(sat)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1124,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "in(sat)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1124,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "bd",
+  "bd(probhat)",
+  "in(ben)",
+  "in(ben-kagapa)",
+  "in(ben_baishakhi)",
+  "in(ben_bornona)",
+  "in(ben_gitanjali)",
+  "in(ben_inscript)",
+  "in(ben_probhat)",
+  "in(ori)",
+  "in(ori-bolnagri)",
+  "in(ori-wx)",
+  "np"
+ ]
+}

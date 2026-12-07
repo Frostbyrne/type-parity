@@ -1,0 +1,29 @@
+{
+ "code": "tuk_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "tm",
+  "cov_letters": 0.999985,
+  "cov_letters_core": 0.999985,
+  "cov_all": 0.999985,
+  "kpc": 0.9179,
+  "untypeable": [
+   [
+    "́",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "de(tr)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0219,
+  "untypeable": [],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

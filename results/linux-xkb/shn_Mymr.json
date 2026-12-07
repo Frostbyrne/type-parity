@@ -1,0 +1,34 @@
+{
+ "code": "shn_Mymr",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "mm(shn)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999994,
+  "kpc": 1.1788,
+  "untypeable": [
+   [
+    "႑",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "mm(shn)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999994,
+  "kpc": 1.1788,
+  "untypeable": [
+   [
+    "႑",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

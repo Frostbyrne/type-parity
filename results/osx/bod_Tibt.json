@@ -1,0 +1,163 @@
+{
+ "code": "bod_Tibt",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "bo-t-k0-osx-qwerty",
+  "cov_letters": 0.999972,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999746,
+  "kpc": 1.132,
+  "untypeable": [
+   [
+    "“",
+    9
+   ],
+   [
+    "”",
+    9
+   ],
+   [
+    "’",
+    6
+   ],
+   [
+    "‘",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "—",
+    2
+   ],
+   [
+    "ྰ",
+    1
+   ],
+   [
+    "ྼ",
+    1
+   ],
+   [
+    "ཪ",
+    1
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "bo-t-k0-osx-qwerty",
+  "cov_letters": 0.999972,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999746,
+  "kpc": 1.132,
+  "untypeable": [
+   [
+    "“",
+    9
+   ],
+   [
+    "”",
+    9
+   ],
+   [
+    "’",
+    6
+   ],
+   [
+    "‘",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "—",
+    2
+   ],
+   [
+    "ྰ",
+    1
+   ],
+   [
+    "ྼ",
+    1
+   ],
+   [
+    "ཪ",
+    1
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Tibt",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 145884,
+  "n_letters": 107926,
+  "n_letters_core": 107915,
+  "ignored_top": [
+   [
+    "S",
+    23
+   ],
+   [
+    "a",
+    22
+   ],
+   [
+    "m",
+    22
+   ],
+   [
+    "e",
+    19
+   ],
+   [
+    "p",
+    16
+   ],
+   [
+    "G",
+    15
+   ],
+   [
+    "r",
+    14
+   ],
+   [
+    "P",
+    14
+   ],
+   [
+    "M",
+    13
+   ],
+   [
+    "N",
+    12
+   ]
+  ],
+  "n_ignored": 365
+ }
+}

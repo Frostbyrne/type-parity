@@ -1,0 +1,24 @@
+{
+ "code": "slv_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "si(alternatequotes)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9984,
+  "untypeable": [],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "lt(sgs)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9979,
+  "untypeable": [],
+  "n_native_layouts": 3
+ },
+ "native_excluded_by_script": []
+}

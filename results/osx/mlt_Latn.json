@@ -1,0 +1,55 @@
+{
+ "code": "mlt_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "mt-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0443,
+  "untypeable": [
+   [
+    "~",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "mt-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0443,
+  "untypeable": [
+   [
+    "~",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 127144,
+  "n_letters": 118671,
+  "n_letters_core": 118653,
+  "ignored_top": [
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 4
+ }
+}

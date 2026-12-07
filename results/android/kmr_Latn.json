@@ -1,0 +1,24 @@
+{
+ "code": "kmr_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "et-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1676,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 107806,
+  "n_letters": 104762,
+  "n_letters_core": 104750,
+  "ignored_top": [],
+  "n_ignored": 0
+ }
+}

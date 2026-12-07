@@ -1,0 +1,99 @@
+{
+ "code": "pes_Arab",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "fa-t-k0-windows-extended",
+  "cov_letters": 0.999989,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999849,
+  "kpc": 1.0418,
+  "untypeable": [
+   [
+    ",",
+    10
+   ],
+   [
+    "'",
+    4
+   ],
+   [
+    "ۀ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "fa-t-k0-windows-extended",
+  "cov_letters": 0.999989,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999849,
+  "kpc": 1.0418,
+  "untypeable": [
+   [
+    ",",
+    10
+   ],
+   [
+    "'",
+    4
+   ],
+   [
+    "ۀ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 99112,
+  "n_letters": 94920,
+  "n_letters_core": 94907,
+  "ignored_top": [
+   [
+    "«",
+    139
+   ],
+   [
+    "»",
+    138
+   ],
+   [
+    "a",
+    93
+   ],
+   [
+    "e",
+    78
+   ],
+   [
+    "i",
+    68
+   ],
+   [
+    "n",
+    63
+   ],
+   [
+    "r",
+    50
+   ],
+   [
+    "o",
+    44
+   ],
+   [
+    "s",
+    43
+   ],
+   [
+    "S",
+    40
+   ]
+  ],
+  "n_ignored": 1329
+ }
+}

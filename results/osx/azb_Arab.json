@@ -1,0 +1,94 @@
+{
+ "code": "azb_Arab",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fa-t-k0-osx",
+  "cov_letters": 0.99999,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.997782,
+  "kpc": 1.0167,
+  "untypeable": [
+   [
+    "\"",
+    215
+   ],
+   [
+    "ۆ",
+    1
+   ],
+   [
+    "’",
+    1
+   ],
+   [
+    "—",
+    1
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "”",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 99634,
+  "n_letters": 96889,
+  "n_letters_core": 96884,
+  "ignored_top": [
+   [
+    "S",
+    14
+   ],
+   [
+    "P",
+    8
+   ],
+   [
+    "r",
+    8
+   ],
+   [
+    "T",
+    7
+   ],
+   [
+    "C",
+    7
+   ],
+   [
+    "N",
+    7
+   ],
+   [
+    "⁣",
+    7
+   ],
+   [
+    "A",
+    7
+   ],
+   [
+    "s",
+    7
+   ],
+   [
+    "i",
+    7
+   ]
+  ],
+  "n_ignored": 180
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "code": "mkd_Cyrl",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "mk-t-k0-osx",
+  "cov_letters": 0.999743,
+  "cov_letters_core": 0.999743,
+  "cov_all": 0.999724,
+  "kpc": 1.0248,
+  "untypeable": [
+   [
+    "ѐ",
+    20
+   ],
+   [
+    "ѝ",
+    9
+   ],
+   [
+    "¥",
+    3
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "mk-t-k0-osx",
+  "cov_letters": 0.999743,
+  "cov_letters_core": 0.999743,
+  "cov_all": 0.999724,
+  "kpc": 1.0248,
+  "untypeable": [
+   [
+    "ѐ",
+    20
+   ],
+   [
+    "ѝ",
+    9
+   ],
+   [
+    "¥",
+    3
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 115960,
+  "n_letters": 112840,
+  "n_letters_core": 112835,
+  "ignored_top": [
+   [
+    "i",
+    34
+   ],
+   [
+    "a",
+    32
+   ],
+   [
+    "o",
+    32
+   ],
+   [
+    "s",
+    28
+   ],
+   [
+    "e",
+    28
+   ],
+   [
+    "n",
+    25
+   ],
+   [
+    "t",
+    22
+   ],
+   [
+    "S",
+    19
+   ],
+   [
+    "r",
+    18
+   ],
+   [
+    "c",
+    15
+   ]
+  ],
+  "n_ignored": 468
+ }
+}

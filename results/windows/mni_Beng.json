@@ -1,0 +1,110 @@
+{
+ "code": "mni_Beng",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "bn-t-k0-windows-qwerty",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.988434,
+  "kpc": 1.1408,
+  "untypeable": [
+   [
+    "।",
+    1129
+   ],
+   [
+    "\"",
+    157
+   ],
+   [
+    "'",
+    23
+   ],
+   [
+    "/",
+    20
+   ],
+   [
+    ":",
+    20
+   ],
+   [
+    ";",
+    15
+   ],
+   [
+    "?",
+    5
+   ],
+   [
+    "$",
+    4
+   ],
+   [
+    "‌",
+    4
+   ],
+   [
+    "!",
+    3
+   ],
+   [
+    "+",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Beng",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 119402,
+  "n_letters": 116656,
+  "n_letters_core": 116655,
+  "ignored_top": [
+   [
+    "S",
+    41
+   ],
+   [
+    "A",
+    33
+   ],
+   [
+    "U",
+    31
+   ],
+   [
+    "m",
+    30
+   ],
+   [
+    "N",
+    23
+   ],
+   [
+    "P",
+    21
+   ],
+   [
+    "I",
+    20
+   ],
+   [
+    "C",
+    18
+   ],
+   [
+    "T",
+    17
+   ],
+   [
+    "M",
+    17
+   ]
+  ],
+  "n_ignored": 452
+ }
+}

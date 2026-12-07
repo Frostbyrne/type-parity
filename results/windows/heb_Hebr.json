@@ -1,0 +1,83 @@
+{
+ "code": "heb_Hebr",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "he-t-k0-windows",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999822,
+  "kpc": 1.006,
+  "untypeable": [
+   [
+    "־",
+    15
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "he-t-k0-windows",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999822,
+  "kpc": 1.006,
+  "untypeable": [
+   [
+    "־",
+    15
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Hebr",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 84259,
+  "n_letters": 81003,
+  "n_letters_core": 81003,
+  "ignored_top": [
+   [
+    "a",
+    38
+   ],
+   [
+    "e",
+    29
+   ],
+   [
+    "i",
+    25
+   ],
+   [
+    "n",
+    24
+   ],
+   [
+    "o",
+    24
+   ],
+   [
+    "S",
+    22
+   ],
+   [
+    "r",
+    19
+   ],
+   [
+    "s",
+    19
+   ],
+   [
+    "A",
+    18
+   ],
+   [
+    "N",
+    18
+   ]
+  ],
+  "n_ignored": 541
+ }
+}

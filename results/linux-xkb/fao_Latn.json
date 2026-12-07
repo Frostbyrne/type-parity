@@ -1,0 +1,29 @@
+{
+ "code": "fao_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "fo",
+  "cov_letters": 0.999983,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999983,
+  "kpc": 1.0242,
+  "untypeable": [
+   [
+    "̆",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "fi(classic)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0656,
+  "untypeable": [],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

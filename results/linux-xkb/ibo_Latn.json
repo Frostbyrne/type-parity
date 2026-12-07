@@ -1,0 +1,57 @@
+{
+ "code": "ibo_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ng(igbo)",
+  "cov_letters": 0.998133,
+  "cov_letters_core": 0.998218,
+  "cov_all": 0.9982,
+  "kpc": 0.9248,
+  "untypeable": [
+   [
+    "̀",
+    161
+   ],
+   [
+    "́",
+    36
+   ],
+   [
+    "̄",
+    13
+   ],
+   [
+    "̈",
+    4
+   ],
+   [
+    "̃",
+    3
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "̆",
+    1
+   ],
+   [
+    "̦",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fr(bepo_afnor)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1371,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": []
+}

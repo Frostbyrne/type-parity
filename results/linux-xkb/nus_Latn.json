@@ -1,0 +1,21 @@
+{
+ "code": "nus_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "gh(gillbt)",
+  "cov_letters": 0.942436,
+  "cov_letters_core": 0.942429,
+  "cov_all": 0.943864,
+  "kpc": 1.1218,
+  "untypeable": [
+   [
+    "̈",
+    6766
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": []
+}

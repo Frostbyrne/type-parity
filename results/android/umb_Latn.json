@@ -1,0 +1,34 @@
+{
+ "code": "umb_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "eo-t-k0-android-600dpi",
+  "cov_letters": 0.998171,
+  "cov_letters_core": 0.998171,
+  "cov_all": 0.998236,
+  "kpc": 1.1346,
+  "untypeable": [
+   [
+    "ẽ",
+    206
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 116785,
+  "n_letters": 112628,
+  "n_letters_core": 112603,
+  "ignored_top": [
+   [
+    "ῖ",
+    7
+   ]
+  ],
+  "n_ignored": 7
+ }
+}

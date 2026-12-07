@@ -1,0 +1,34 @@
+{
+ "code": "mya_Mymr",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "mm",
+  "cov_letters": 0.999993,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999993,
+  "kpc": 1.1359,
+  "untypeable": [
+   [
+    "ၤ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "mm",
+  "cov_letters": 0.999993,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999993,
+  "kpc": 1.1359,
+  "untypeable": [
+   [
+    "ၤ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

@@ -1,0 +1,34 @@
+{
+ "code": "sna_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "tr-t-k0-osx-qwerty-var",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999977,
+  "kpc": 1.0256,
+  "untypeable": [
+   [
+    "…",
+    3
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 130401,
+  "n_letters": 127572,
+  "n_letters_core": 127561,
+  "ignored_top": [
+   [
+    "¾",
+    2
+   ]
+  ],
+  "n_ignored": 2
+ }
+}

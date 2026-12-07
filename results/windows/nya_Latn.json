@@ -1,0 +1,58 @@
+{
+ "code": "nya_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cs-t-k0-windows",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0275,
+  "untypeable": [
+   [
+    "ñ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 127497,
+  "n_letters": 124619,
+  "n_letters_core": 124608,
+  "ignored_top": [
+   [
+    "“",
+    74
+   ],
+   [
+    "”",
+    73
+   ],
+   [
+    "‘",
+    8
+   ],
+   [
+    "’",
+    8
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "⁰",
+    1
+   ]
+  ],
+  "n_ignored": 169
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "aka_Latn": {
+  "base": "gh(akan)",
+  "base_cov": 0.993828,
+  "new_cov": 0.99993,
+  "base_kpc": 1.034,
+  "new_kpc": 1.0398,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "̈",
+    3
+   ],
+   [
+    "̆",
+    2
+   ],
+   [
+    "̇",
+    1
+   ],
+   [
+    "̧",
+    1
+   ]
+  ]
+ },
+ "fon_Latn": {
+  "base": "tg",
+  "base_cov": 0.998783,
+  "new_cov": 0.999817,
+  "base_kpc": 1.2473,
+  "new_kpc": 1.2483,
+  "added": 3,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "Ð",
+    3
+   ],
+   [
+    "̀",
+    3
+   ],
+   [
+    "̧",
+    3
+   ],
+   [
+    "̇",
+    2
+   ],
+   [
+    "̰",
+    2
+   ]
+  ]
+ },
+ "kbp_Latn": {
+  "base": "tg",
+  "base_cov": 0.999526,
+  "new_cov": 0.999939,
+  "base_kpc": 1.3505,
+  "new_kpc": 1.3511,
+  "added": 4,
+  "compiles": true,
+  "still_untypeable": [
+   [
+    "ɭ",
+    3
+   ],
+   [
+    "̂",
+    2
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "ʈ",
+    1
+   ]
+  ]
+ }
+}

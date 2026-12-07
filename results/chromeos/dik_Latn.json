@@ -1,0 +1,74 @@
+{
+ "code": "dik_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fi-t-k0-chromeos",
+  "cov_letters": 0.947627,
+  "cov_letters_core": 0.947611,
+  "cov_all": 0.949147,
+  "kpc": 1.1402,
+  "untypeable": [
+   [
+    "ɔ",
+    2486
+   ],
+   [
+    "ɛ",
+    1721
+   ],
+   [
+    "ɣ",
+    266
+   ],
+   [
+    "Ɣ",
+    10
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 88156,
+  "n_letters": 85598,
+  "n_letters_core": 85572,
+  "ignored_top": [
+   [
+    "ε",
+    386
+   ],
+   [
+    "…",
+    9
+   ],
+   [
+    "—",
+    5
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "“",
+    2
+   ],
+   [
+    "”",
+    2
+   ],
+   [
+    "​",
+    2
+   ],
+   [
+    "–",
+    1
+   ]
+  ],
+  "n_ignored": 410
+ }
+}

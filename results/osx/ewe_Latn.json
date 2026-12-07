@@ -1,0 +1,42 @@
+{
+ "code": "ewe_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ga-t-k0-osx-extended",
+  "cov_letters": 0.99999,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.99999,
+  "kpc": 1.322,
+  "untypeable": [
+   [
+    "ᴐ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 101639,
+  "n_letters": 99291,
+  "n_letters_core": 99270,
+  "ignored_top": [
+   [
+    "ͻ",
+    835
+   ],
+   [
+    "ט",
+    45
+   ],
+   [
+    "²",
+    2
+   ]
+  ],
+  "n_ignored": 882
+ }
+}

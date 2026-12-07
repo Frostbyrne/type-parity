@@ -1,0 +1,29 @@
+{
+ "code": "bod_Tibt",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "cn(tib)",
+  "cov_letters": 0.999972,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999979,
+  "kpc": 1.0806,
+  "untypeable": [
+   [
+    "༹",
+    3
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "bt",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0843,
+  "untypeable": [],
+  "n_native_layouts": 2
+ },
+ "native_excluded_by_script": []
+}

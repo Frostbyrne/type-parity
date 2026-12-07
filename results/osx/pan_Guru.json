@@ -1,0 +1,131 @@
+{
+ "code": "pan_Guru",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "pa-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.998469,
+  "kpc": 1.139,
+  "untypeable": [
+   [
+    "‘",
+    123
+   ],
+   [
+    "“",
+    19
+   ],
+   [
+    "”",
+    17
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "’",
+    2
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "pa-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.998469,
+  "kpc": 1.139,
+  "untypeable": [
+   [
+    "‘",
+    123
+   ],
+   [
+    "“",
+    19
+   ],
+   [
+    "”",
+    17
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "’",
+    2
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Guru",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 108449,
+  "n_letters": 105242,
+  "n_letters_core": 105242,
+  "ignored_top": [
+   [
+    "a",
+    20
+   ],
+   [
+    "e",
+    18
+   ],
+   [
+    "r",
+    18
+   ],
+   [
+    "A",
+    14
+   ],
+   [
+    "M",
+    14
+   ],
+   [
+    "i",
+    13
+   ],
+   [
+    "o",
+    13
+   ],
+   [
+    "p",
+    12
+   ],
+   [
+    "I",
+    12
+   ],
+   [
+    "T",
+    11
+   ]
+  ],
+  "n_ignored": 350
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "code": "vec_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cs-t-k0-windows",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999991,
+  "kpc": 1.0854,
+  "untypeable": [
+   [
+    "ñ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 108600,
+  "n_letters": 106120,
+  "n_letters_core": 106112,
+  "ignored_top": [
+   [
+    "’",
+    432
+   ],
+   [
+    "‘",
+    288
+   ],
+   [
+    "“",
+    71
+   ],
+   [
+    "”",
+    70
+   ],
+   [
+    "°",
+    10
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "–",
+    1
+   ]
+  ],
+  "n_ignored": 876
+ }
+}

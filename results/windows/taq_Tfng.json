@@ -1,0 +1,107 @@
+{
+ "code": "taq_Tfng",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "tmh-t-k0-windows-extended",
+  "cov_letters": 0.999307,
+  "cov_letters_core": 0.999363,
+  "cov_all": 0.999388,
+  "kpc": 1.1122,
+  "untypeable": [
+   [
+    "̣",
+    47
+   ],
+   [
+    "̌",
+    10
+   ],
+   [
+    "̇",
+    3
+   ],
+   [
+    "ⵦ",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "tmh-t-k0-windows-extended",
+  "cov_letters": 0.999307,
+  "cov_letters_core": 0.999363,
+  "cov_all": 0.999388,
+  "kpc": 1.1122,
+  "untypeable": [
+   [
+    "̣",
+    47
+   ],
+   [
+    "̌",
+    10
+   ],
+   [
+    "̇",
+    3
+   ],
+   [
+    "ⵦ",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Tfng",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 101383,
+  "n_letters": 89522,
+  "n_letters_core": 89508,
+  "ignored_top": [
+   [
+    "I",
+    106
+   ],
+   [
+    "e",
+    85
+   ],
+   [
+    "a",
+    81
+   ],
+   [
+    "i",
+    78
+   ],
+   [
+    "o",
+    69
+   ],
+   [
+    "t",
+    63
+   ],
+   [
+    "r",
+    61
+   ],
+   [
+    "s",
+    60
+   ],
+   [
+    "n",
+    52
+   ],
+   [
+    "c",
+    44
+   ]
+  ],
+  "n_ignored": 1217
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "code": "srd_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ro-t-k0-osx-extended",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.993389,
+  "kpc": 1.0636,
+  "untypeable": [
+   [
+    "’",
+    840
+   ],
+   [
+    "‘",
+    4
+   ],
+   [
+    "–",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 127818,
+  "n_letters": 124086,
+  "n_letters_core": 124069,
+  "ignored_top": [
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 4
+ }
+}

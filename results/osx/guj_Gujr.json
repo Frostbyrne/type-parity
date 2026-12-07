@@ -1,0 +1,99 @@
+{
+ "code": "guj_Gujr",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "gu-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999953,
+  "kpc": 1.1307,
+  "untypeable": [
+   [
+    "¥",
+    3
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "gu-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999953,
+  "kpc": 1.1307,
+  "untypeable": [
+   [
+    "¥",
+    3
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Gujr",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 105332,
+  "n_letters": 102303,
+  "n_letters_core": 102293,
+  "ignored_top": [
+   [
+    "S",
+    13
+   ],
+   [
+    "P",
+    12
+   ],
+   [
+    "A",
+    11
+   ],
+   [
+    "N",
+    10
+   ],
+   [
+    "I",
+    10
+   ],
+   [
+    "e",
+    10
+   ],
+   [
+    "C",
+    9
+   ],
+   [
+    "T",
+    9
+   ],
+   [
+    "G",
+    7
+   ],
+   [
+    "H",
+    7
+   ]
+  ],
+  "n_ignored": 197
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "code": "tum_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "en-GB-t-k0-windows-extended",
+  "cov_letters": 0.999972,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999973,
+  "kpc": 1.0539,
+  "untypeable": [
+   [
+    "ğ",
+    1
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "ş",
+    1
+   ],
+   [
+    "ă",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 148088,
+  "n_letters": 145154,
+  "n_letters_core": 145144,
+  "ignored_top": [
+   [
+    "—",
+    5
+   ],
+   [
+    "…",
+    4
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "’",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 16
+ }
+}

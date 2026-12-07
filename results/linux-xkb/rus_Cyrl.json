@@ -1,0 +1,27 @@
+{
+ "code": "rus_Cyrl",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ru(phonetic_dvorak)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0124,
+  "untypeable": [],
+  "n_native_layouts": 22
+ },
+ "any": {
+  "layout": "ru(phonetic_dvorak)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0124,
+  "untypeable": [],
+  "n_native_layouts": 22
+ },
+ "native_excluded_by_script": [
+  "ge(ru)",
+  "ru(ruchey_en)"
+ ]
+}

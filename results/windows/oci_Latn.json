@@ -1,0 +1,70 @@
+{
+ "code": "oci_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cs-t-k0-windows",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0853,
+  "untypeable": [
+   [
+    "ñ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 125769,
+  "n_letters": 121980,
+  "n_letters_core": 121967,
+  "ignored_top": [
+   [
+    "’",
+    417
+   ],
+   [
+    "—",
+    10
+   ],
+   [
+    "“",
+    7
+   ],
+   [
+    "”",
+    7
+   ],
+   [
+    "–",
+    3
+   ],
+   [
+    "‘",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 455
+ }
+}

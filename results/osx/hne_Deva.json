@@ -1,0 +1,86 @@
+{
+ "code": "hne_Deva",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "hi-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.99923,
+  "kpc": 1.1192,
+  "untypeable": [
+   [
+    "‍",
+    69
+   ],
+   [
+    "–",
+    4
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "‌",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Deva",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 101339,
+  "n_letters": 98421,
+  "n_letters_core": 98418,
+  "ignored_top": [
+   [
+    "q",
+    136
+   ],
+   [
+    "u",
+    136
+   ],
+   [
+    "o",
+    136
+   ],
+   [
+    "t",
+    136
+   ],
+   [
+    "​",
+    14
+   ],
+   [
+    "I",
+    5
+   ],
+   [
+    "G",
+    3
+   ],
+   [
+    "S",
+    3
+   ],
+   [
+    "W",
+    3
+   ],
+   [
+    "P",
+    3
+   ]
+  ],
+  "n_ignored": 595
+ }
+}

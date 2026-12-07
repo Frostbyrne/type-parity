@@ -1,0 +1,62 @@
+{
+ "code": "fon_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "chr-t-k0-osx-qwerty",
+  "cov_letters": 0.99997,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.99997,
+  "kpc": 1.8099,
+  "untypeable": [
+   [
+    "̠",
+    1
+   ],
+   [
+    "ɑ",
+    1
+   ],
+   [
+    "ᴐ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 101544,
+  "n_letters": 98421,
+  "n_letters_core": 98367,
+  "ignored_top": [
+   [
+    "έ",
+    2
+   ],
+   [
+    "ε",
+    1
+   ],
+   [
+    "ὲ",
+    1
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "²",
+    1
+   ]
+  ],
+  "n_ignored": 7
+ }
+}

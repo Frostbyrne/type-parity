@@ -1,0 +1,110 @@
+{
+ "code": "bjn_Arab",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ckb-t-k0-windows",
+  "cov_letters": 0.941997,
+  "cov_letters_core": 0.94202,
+  "cov_all": 0.941006,
+  "kpc": 1.1753,
+  "untypeable": [
+   [
+    "ڠ",
+    3079
+   ],
+   [
+    "ڬ",
+    904
+   ],
+   [
+    "ڽ",
+    840
+   ],
+   [
+    "ݢ",
+    790
+   ],
+   [
+    ",",
+    311
+   ],
+   [
+    "ۑ",
+    61
+   ],
+   [
+    "ݞ",
+    51
+   ],
+   [
+    "ۏ",
+    37
+   ],
+   [
+    ";",
+    16
+   ],
+   [
+    "ْ",
+    2
+   ],
+   [
+    "ۜ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 103265,
+  "n_letters": 99391,
+  "n_letters_core": 99379,
+  "ignored_top": [
+   [
+    "–",
+    24
+   ],
+   [
+    "”",
+    13
+   ],
+   [
+    "“",
+    13
+   ],
+   [
+    "—",
+    7
+   ],
+   [
+    "…",
+    4
+   ],
+   [
+    "’",
+    4
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "I",
+    1
+   ]
+  ],
+  "n_ignored": 73
+ }
+}

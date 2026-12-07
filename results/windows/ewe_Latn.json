@@ -1,0 +1,118 @@
+{
+ "code": "ewe_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fi-t-k0-windows-extended",
+  "cov_letters": 0.903637,
+  "cov_letters_core": 0.903717,
+  "cov_all": 0.905855,
+  "kpc": 1.0648,
+  "untypeable": [
+   [
+    "ɔ",
+    4319
+   ],
+   [
+    "ɖ",
+    2397
+   ],
+   [
+    "ƒ",
+    1829
+   ],
+   [
+    "ɣ",
+    229
+   ],
+   [
+    "ʋ",
+    227
+   ],
+   [
+    "ẽ",
+    198
+   ],
+   [
+    "̃",
+    151
+   ],
+   [
+    "ɛ",
+    108
+   ],
+   [
+    "Ƒ",
+    28
+   ],
+   [
+    "Ɖ",
+    22
+   ],
+   [
+    "ĕ",
+    22
+   ],
+   [
+    "Ɣ",
+    19
+   ],
+   [
+    "Ʋ",
+    9
+   ],
+   [
+    "ŭ",
+    3
+   ],
+   [
+    "ᴐ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 101630,
+  "n_letters": 99291,
+  "n_letters_core": 99270,
+  "ignored_top": [
+   [
+    "ͻ",
+    835
+   ],
+   [
+    "ט",
+    45
+   ],
+   [
+    "’",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "”",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 891
+ }
+}

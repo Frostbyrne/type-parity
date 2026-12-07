@@ -1,0 +1,66 @@
+{
+ "code": "gaz_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "vi-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.991261,
+  "kpc": 1.0259,
+  "untypeable": [
+   [
+    "’",
+    1055
+   ],
+   [
+    "”",
+    63
+   ],
+   [
+    "“",
+    55
+   ],
+   [
+    "—",
+    10
+   ],
+   [
+    "‘",
+    10
+   ],
+   [
+    "–",
+    3
+   ],
+   [
+    "…",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 136969,
+  "n_letters": 132904,
+  "n_letters_core": 132901,
+  "ignored_top": [
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 4
+ }
+}

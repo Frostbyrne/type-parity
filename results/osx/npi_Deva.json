@@ -1,0 +1,139 @@
+{
+ "code": "npi_Deva",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "ne-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.997914,
+  "kpc": 1.0758,
+  "untypeable": [
+   [
+    "“",
+    82
+   ],
+   [
+    "”",
+    81
+   ],
+   [
+    "‍",
+    34
+   ],
+   [
+    "‌",
+    20
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "–",
+    2
+   ],
+   [
+    "—",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ne-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.997914,
+  "kpc": 1.0758,
+  "untypeable": [
+   [
+    "“",
+    82
+   ],
+   [
+    "”",
+    81
+   ],
+   [
+    "‍",
+    34
+   ],
+   [
+    "‌",
+    20
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "–",
+    2
+   ],
+   [
+    "—",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Deva",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 107401,
+  "n_letters": 104910,
+  "n_letters_core": 104907,
+  "ignored_top": [
+   [
+    "a",
+    81
+   ],
+   [
+    "n",
+    59
+   ],
+   [
+    "e",
+    53
+   ],
+   [
+    "r",
+    47
+   ],
+   [
+    "S",
+    42
+   ],
+   [
+    "o",
+    36
+   ],
+   [
+    "i",
+    35
+   ],
+   [
+    "A",
+    34
+   ],
+   [
+    "h",
+    32
+   ],
+   [
+    "T",
+    24
+   ]
+  ],
+  "n_ignored": 911
+ }
+}

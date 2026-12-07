@@ -1,0 +1,65 @@
+{
+ "code": "ydd_Hebr",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "he-t-k0-windows-extended",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0034,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Hebr",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 118250,
+  "n_letters": 114956,
+  "n_letters_core": 114956,
+  "ignored_top": [
+   [
+    "S",
+    49
+   ],
+   [
+    "A",
+    36
+   ],
+   [
+    "U",
+    35
+   ],
+   [
+    "N",
+    26
+   ],
+   [
+    "P",
+    24
+   ],
+   [
+    "M",
+    21
+   ],
+   [
+    "I",
+    21
+   ],
+   [
+    "C",
+    19
+   ],
+   [
+    "T",
+    17
+   ],
+   [
+    "D",
+    16
+   ]
+  ],
+  "n_ignored": 541
+ }
+}

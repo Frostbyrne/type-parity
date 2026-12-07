@@ -1,0 +1,78 @@
+{
+ "code": "tat_Cyrl",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "kk-t-k0-osx",
+  "cov_letters": 0.996042,
+  "cov_letters_core": 0.996042,
+  "cov_all": 0.996146,
+  "kpc": 1.0252,
+  "untypeable": [
+   [
+    "җ",
+    417
+   ],
+   [
+    "Җ",
+    24
+   ],
+   [
+    "—",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 114682,
+  "n_letters": 111428,
+  "n_letters_core": 111424,
+  "ignored_top": [
+   [
+    "i",
+    47
+   ],
+   [
+    "e",
+    43
+   ],
+   [
+    "o",
+    41
+   ],
+   [
+    "a",
+    39
+   ],
+   [
+    "s",
+    31
+   ],
+   [
+    "n",
+    30
+   ],
+   [
+    "r",
+    27
+   ],
+   [
+    "t",
+    26
+   ],
+   [
+    "S",
+    23
+   ],
+   [
+    "l",
+    23
+   ]
+  ],
+  "n_ignored": 641
+ }
+}

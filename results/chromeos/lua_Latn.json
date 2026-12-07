@@ -1,0 +1,65 @@
+{
+ "code": "lua_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cs-t-k0-chromeos-qwerty",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0268,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 120067,
+  "n_letters": 117301,
+  "n_letters_core": 117279,
+  "ignored_top": [
+   [
+    "“",
+    9
+   ],
+   [
+    "”",
+    9
+   ],
+   [
+    "—",
+    6
+   ],
+   [
+    "⁣",
+    4
+   ],
+   [
+    "…",
+    3
+   ],
+   [
+    "–",
+    2
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "‘",
+    1
+   ]
+  ],
+  "n_ignored": 40
+ }
+}

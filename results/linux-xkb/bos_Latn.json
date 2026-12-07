@@ -1,0 +1,24 @@
+{
+ "code": "bos_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "ba(alternatequotes)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9981,
+  "untypeable": [],
+  "n_native_layouts": 6
+ },
+ "any": {
+  "layout": "ba(alternatequotes)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 0.9981,
+  "untypeable": [],
+  "n_native_layouts": 6
+ },
+ "native_excluded_by_script": []
+}

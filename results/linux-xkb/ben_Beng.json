@@ -1,0 +1,34 @@
+{
+ "code": "ben_Beng",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "in(ben-kagapa)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999991,
+  "kpc": 1.14,
+  "untypeable": [
+   [
+    "৷",
+    1
+   ]
+  ],
+  "n_native_layouts": 9
+ },
+ "any": {
+  "layout": "in(asm-kagapa)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999991,
+  "kpc": 1.14,
+  "untypeable": [
+   [
+    "৷",
+    1
+   ]
+  ],
+  "n_native_layouts": 9
+ },
+ "native_excluded_by_script": []
+}

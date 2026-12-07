@@ -1,0 +1,115 @@
+{
+ "code": "mya_Mymr",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "my-t-k0-osx",
+  "cov_letters": 0.999993,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999928,
+  "kpc": 1.1646,
+  "untypeable": [
+   [
+    "‌",
+    3
+   ],
+   [
+    "“",
+    3
+   ],
+   [
+    "”",
+    3
+   ],
+   [
+    "°",
+    1
+   ],
+   [
+    "ၤ",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "my-t-k0-osx",
+  "cov_letters": 0.999993,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999928,
+  "kpc": 1.1646,
+  "untypeable": [
+   [
+    "‌",
+    3
+   ],
+   [
+    "“",
+    3
+   ],
+   [
+    "”",
+    3
+   ],
+   [
+    "°",
+    1
+   ],
+   [
+    "ၤ",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Mymr",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 151970,
+  "n_letters": 147829,
+  "n_letters_core": 147826,
+  "ignored_top": [
+   [
+    "a",
+    118
+   ],
+   [
+    "e",
+    99
+   ],
+   [
+    "o",
+    96
+   ],
+   [
+    "n",
+    93
+   ],
+   [
+    "i",
+    92
+   ],
+   [
+    "r",
+    71
+   ],
+   [
+    "s",
+    67
+   ],
+   [
+    "S",
+    66
+   ],
+   [
+    "l",
+    61
+   ],
+   [
+    "t",
+    60
+   ]
+  ],
+  "n_ignored": 1527
+ }
+}

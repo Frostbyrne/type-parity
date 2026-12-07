@@ -1,0 +1,131 @@
+{
+ "code": "tel_Telu",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "te-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.9979,
+  "kpc": 1.072,
+  "untypeable": [
+   [
+    "‌",
+    228
+   ],
+   [
+    "–",
+    3
+   ],
+   [
+    "’",
+    3
+   ],
+   [
+    "‘",
+    2
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "”",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "te-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.9979,
+  "kpc": 1.072,
+  "untypeable": [
+   [
+    "‌",
+    228
+   ],
+   [
+    "–",
+    3
+   ],
+   [
+    "’",
+    3
+   ],
+   [
+    "‘",
+    2
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "”",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Telu",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 113815,
+  "n_letters": 110174,
+  "n_letters_core": 110163,
+  "ignored_top": [
+   [
+    "a",
+    115
+   ],
+   [
+    "e",
+    110
+   ],
+   [
+    "i",
+    99
+   ],
+   [
+    "r",
+    89
+   ],
+   [
+    "s",
+    82
+   ],
+   [
+    "n",
+    81
+   ],
+   [
+    "o",
+    78
+   ],
+   [
+    "t",
+    69
+   ],
+   [
+    "h",
+    48
+   ],
+   [
+    "S",
+    46
+   ]
+  ],
+  "n_ignored": 1541
+ }
+}

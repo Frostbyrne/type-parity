@@ -1,0 +1,49 @@
+{
+ "code": "bam_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "eo-t-k0-android-600dpi",
+  "cov_letters": 0.897905,
+  "cov_letters_core": 0.897902,
+  "cov_all": 0.901071,
+  "kpc": 1.1058,
+  "untypeable": [
+   [
+    "ɛ",
+    4688
+   ],
+   [
+    "ɔ",
+    4588
+   ],
+   [
+    "ɲ",
+    738
+   ],
+   [
+    "Ɛ",
+    218
+   ],
+   [
+    "Ɲ",
+    27
+   ],
+   [
+    "Ɔ",
+    8
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 103782,
+  "n_letters": 100563,
+  "n_letters_core": 100560,
+  "ignored_top": [],
+  "n_ignored": 0
+ }
+}

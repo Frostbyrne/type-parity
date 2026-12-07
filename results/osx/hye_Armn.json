@@ -1,0 +1,78 @@
+{
+ "code": "hye_Armn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "hy-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1557,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "hy-AREVMDA-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.993244,
+  "kpc": 1.0281,
+  "untypeable": [
+   [
+    ":",
+    855
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Armn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 126558,
+  "n_letters": 122854,
+  "n_letters_core": 122848,
+  "ignored_top": [
+   [
+    "i",
+    16
+   ],
+   [
+    "r",
+    11
+   ],
+   [
+    "․",
+    10
+   ],
+   [
+    "N",
+    10
+   ],
+   [
+    "e",
+    10
+   ],
+   [
+    "a",
+    9
+   ],
+   [
+    "H",
+    8
+   ],
+   [
+    "p",
+    8
+   ],
+   [
+    "A",
+    7
+   ],
+   [
+    "I",
+    7
+   ]
+  ],
+  "n_ignored": 215
+ }
+}

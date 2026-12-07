@@ -1,0 +1,40 @@
+{
+ "code": "azj_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "az",
+  "cov_letters": 0.999883,
+  "cov_letters_core": 0.99993,
+  "cov_all": 0.999886,
+  "kpc": 0.9834,
+  "untypeable": [
+   [
+    "W",
+    9
+   ],
+   [
+    "w",
+    4
+   ],
+   [
+    "́",
+    2
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "fi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1751,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "native_excluded_by_script": [
+  "az(cyrillic)",
+  "ir(azb)"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "code": "nus_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "eo-t-k0-android-600dpi",
+  "cov_letters": 0.78313,
+  "cov_letters_core": 0.783113,
+  "cov_all": 0.78884,
+  "kpc": 1.1641,
+  "untypeable": [
+   [
+    "ɛ",
+    10017
+   ],
+   [
+    "̱",
+    9621
+   ],
+   [
+    "ɔ",
+    3394
+   ],
+   [
+    "ɣ",
+    665
+   ],
+   [
+    "̈",
+    209
+   ],
+   [
+    "Ɛ",
+    100
+   ],
+   [
+    "Ɣ",
+    60
+   ],
+   [
+    "ṉ",
+    1
+   ],
+   [
+    "Ɔ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 113980,
+  "n_letters": 110979,
+  "n_letters_core": 110961,
+  "ignored_top": [],
+  "n_ignored": 0
+ }
+}

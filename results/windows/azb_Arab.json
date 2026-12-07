@@ -1,0 +1,114 @@
+{
+ "code": "azb_Arab",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fa-t-k0-windows",
+  "cov_letters": 0.99999,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.99758,
+  "kpc": 1.0204,
+  "untypeable": [
+   [
+    "۱",
+    59
+   ],
+   [
+    "۰",
+    49
+   ],
+   [
+    "۲",
+    24
+   ],
+   [
+    "۹",
+    20
+   ],
+   [
+    "۷",
+    20
+   ],
+   [
+    "۸",
+    19
+   ],
+   [
+    "۵",
+    17
+   ],
+   [
+    "۶",
+    15
+   ],
+   [
+    "۳",
+    8
+   ],
+   [
+    "۴",
+    7
+   ],
+   [
+    "'",
+    2
+   ],
+   [
+    "ۆ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 99607,
+  "n_letters": 96889,
+  "n_letters_core": 96884,
+  "ignored_top": [
+   [
+    "S",
+    14
+   ],
+   [
+    "«",
+    11
+   ],
+   [
+    "»",
+    11
+   ],
+   [
+    "P",
+    8
+   ],
+   [
+    "r",
+    8
+   ],
+   [
+    "T",
+    7
+   ],
+   [
+    "C",
+    7
+   ],
+   [
+    "N",
+    7
+   ],
+   [
+    "⁣",
+    7
+   ],
+   [
+    "A",
+    7
+   ]
+  ],
+  "n_ignored": 207
+ }
+}

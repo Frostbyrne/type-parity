@@ -1,0 +1,91 @@
+{
+ "code": "ajp_Arab",
+ "platform": "android",
+ "ime_required": false,
+ "native": {
+  "layout": "ar-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999832,
+  "kpc": 1.0233,
+  "untypeable": [
+   [
+    ",",
+    13
+   ],
+   [
+    "۔",
+    2
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "ar-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999832,
+  "kpc": 1.0233,
+  "untypeable": [
+   [
+    ",",
+    13
+   ],
+   [
+    "۔",
+    2
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 89394,
+  "n_letters": 86730,
+  "n_letters_core": 86720,
+  "ignored_top": [
+   [
+    "a",
+    89
+   ],
+   [
+    "o",
+    66
+   ],
+   [
+    "i",
+    66
+   ],
+   [
+    "e",
+    65
+   ],
+   [
+    "r",
+    55
+   ],
+   [
+    "n",
+    55
+   ],
+   [
+    "s",
+    54
+   ],
+   [
+    "t",
+    45
+   ],
+   [
+    "l",
+    33
+   ],
+   [
+    "u",
+    32
+   ]
+  ],
+  "n_ignored": 958
+ }
+}

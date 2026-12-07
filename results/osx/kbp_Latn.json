@@ -1,0 +1,58 @@
+{
+ "code": "kbp_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "ga-t-k0-osx-extended",
+  "cov_letters": 0.999921,
+  "cov_letters_core": 0.999947,
+  "cov_all": 0.999923,
+  "kpc": 1.9764,
+  "untypeable": [
+   [
+    "ɑ",
+    6
+   ],
+   [
+    "ɭ",
+    3
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 117376,
+  "n_letters": 113246,
+  "n_letters_core": 113223,
+  "ignored_top": [
+   [
+    "ι",
+    216
+   ],
+   [
+    "ʺ",
+    99
+   ],
+   [
+    "­",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "²",
+    1
+   ]
+  ],
+  "n_ignored": 320
+ }
+}

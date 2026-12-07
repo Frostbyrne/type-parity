@@ -1,0 +1,50 @@
+{
+ "code": "ces_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": {
+  "layout": "cs-t-k0-android-600dpi",
+  "cov_letters": 0.999981,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999982,
+  "kpc": 1.1644,
+  "untypeable": [
+   [
+    "ğ",
+    1
+   ],
+   [
+    "ł",
+    1
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "sk-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1645,
+  "untypeable": [],
+  "n_native_layouts": 3
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 108112,
+  "n_letters": 105074,
+  "n_letters_core": 105059,
+  "ignored_top": [
+   [
+    "„",
+    87
+   ],
+   [
+    "⁠",
+    1
+   ]
+  ],
+  "n_ignored": 88
+ }
+}

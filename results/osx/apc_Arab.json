@@ -1,0 +1,99 @@
+{
+ "code": "apc_Arab",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "ar-t-k0-osx-azerty",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999888,
+  "kpc": 1.038,
+  "untypeable": [
+   [
+    "!",
+    7
+   ],
+   [
+    "$",
+    2
+   ],
+   [
+    "٪",
+    1
+   ]
+  ],
+  "n_native_layouts": 5
+ },
+ "any": {
+  "layout": "ar-t-k0-osx-azerty",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999888,
+  "kpc": 1.038,
+  "untypeable": [
+   [
+    "!",
+    7
+   ],
+   [
+    "$",
+    2
+   ],
+   [
+    "٪",
+    1
+   ]
+  ],
+  "n_native_layouts": 5
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 89498,
+  "n_letters": 87109,
+  "n_letters_core": 87105,
+  "ignored_top": [
+   [
+    "a",
+    65
+   ],
+   [
+    "i",
+    55
+   ],
+   [
+    "s",
+    48
+   ],
+   [
+    "o",
+    48
+   ],
+   [
+    "r",
+    42
+   ],
+   [
+    "n",
+    39
+   ],
+   [
+    "e",
+    34
+   ],
+   [
+    "t",
+    27
+   ],
+   [
+    "S",
+    24
+   ],
+   [
+    "l",
+    24
+   ]
+  ],
+  "n_ignored": 732
+ }
+}

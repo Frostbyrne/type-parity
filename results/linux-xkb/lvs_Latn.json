@@ -1,0 +1,31 @@
+{
+ "code": "lvs_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "lv(ergonomic)",
+  "cov_letters": 0.999984,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999984,
+  "kpc": 0.9289,
+  "untypeable": [
+   [
+    "́",
+    2
+   ]
+  ],
+  "n_native_layouts": 7
+ },
+ "any": {
+  "layout": "nz(mao)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0601,
+  "untypeable": [],
+  "n_native_layouts": 7
+ },
+ "native_excluded_by_script": [
+  "lv(modern-cyr)"
+ ]
+}

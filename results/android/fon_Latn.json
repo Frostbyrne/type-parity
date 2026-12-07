@@ -1,0 +1,102 @@
+{
+ "code": "fon_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "eo-t-k0-android-600dpi",
+  "cov_letters": 0.791376,
+  "cov_letters_core": 0.791576,
+  "cov_all": 0.796731,
+  "kpc": 1.2466,
+  "untypeable": [
+   [
+    "ɔ",
+    7779
+   ],
+   [
+    "ɛ",
+    5566
+   ],
+   [
+    "ɖ",
+    3675
+   ],
+   [
+    "́",
+    2009
+   ],
+   [
+    "ǔ",
+    421
+   ],
+   [
+    "ǎ",
+    228
+   ],
+   [
+    "ǐ",
+    228
+   ],
+   [
+    "̌",
+    194
+   ],
+   [
+    "̀",
+    139
+   ],
+   [
+    "Ɖ",
+    104
+   ],
+   [
+    "ǒ",
+    84
+   ],
+   [
+    "ĕ",
+    43
+   ],
+   [
+    "ĭ",
+    16
+   ],
+   [
+    "ɗ",
+    9
+   ],
+   [
+    "ŏ",
+    7
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 101014,
+  "n_letters": 98421,
+  "n_letters_core": 98367,
+  "ignored_top": [
+   [
+    "‚",
+    533
+   ],
+   [
+    "έ",
+    2
+   ],
+   [
+    "ε",
+    1
+   ],
+   [
+    "ὲ",
+    1
+   ]
+  ],
+  "n_ignored": 537
+ }
+}

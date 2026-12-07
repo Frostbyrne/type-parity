@@ -1,0 +1,62 @@
+{
+ "code": "deu_Latn",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "de-AT-t-k0-osx",
+  "cov_letters": 0.999977,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999977,
+  "kpc": 1.0636,
+  "untypeable": [
+   [
+    "ğ",
+    1
+   ],
+   [
+    "ł",
+    1
+   ],
+   [
+    "ā",
+    1
+   ]
+  ],
+  "n_native_layouts": 4
+ },
+ "any": {
+  "layout": "fi-t-k0-osx-extended",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0726,
+  "untypeable": [],
+  "n_native_layouts": 4
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 132157,
+  "n_letters": 128460,
+  "n_letters_core": 128449,
+  "ignored_top": [
+   [
+    "​",
+    2
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 6
+ }
+}

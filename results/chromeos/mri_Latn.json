@@ -1,0 +1,29 @@
+{
+ "code": "mri_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "lv-t-k0-chromeos",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0939,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 116325,
+  "n_letters": 112763,
+  "n_letters_core": 112763,
+  "ignored_top": [
+   [
+    "₂",
+    1
+   ]
+  ],
+  "n_ignored": 1
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "code": "tat_Cyrl",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "tt-t-k0-windows-legacy",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0433,
+  "untypeable": [],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "tt-t-k0-windows-legacy",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0433,
+  "untypeable": [],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 114662,
+  "n_letters": 111428,
+  "n_letters_core": 111424,
+  "ignored_top": [
+   [
+    "i",
+    47
+   ],
+   [
+    "e",
+    43
+   ],
+   [
+    "o",
+    41
+   ],
+   [
+    "a",
+    39
+   ],
+   [
+    "s",
+    31
+   ],
+   [
+    "n",
+    30
+   ],
+   [
+    "r",
+    27
+   ],
+   [
+    "t",
+    26
+   ],
+   [
+    "S",
+    23
+   ],
+   [
+    "l",
+    23
+   ]
+  ],
+  "n_ignored": 661
+ }
+}

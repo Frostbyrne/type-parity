@@ -1,0 +1,90 @@
+{
+ "code": "bel_Cyrl",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": {
+  "layout": "be-t-k0-chromeos",
+  "cov_letters": 0.926573,
+  "cov_letters_core": 0.926568,
+  "cov_all": 0.928851,
+  "kpc": 1.0471,
+  "untypeable": [
+   [
+    "і",
+    6534
+   ],
+   [
+    "ў",
+    2442
+   ],
+   [
+    "[",
+    1
+   ],
+   [
+    "]",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "uk-t-k0-chromeos",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.1223,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 126186,
+  "n_letters": 122244,
+  "n_letters_core": 122235,
+  "ignored_top": [
+   [
+    "«",
+    176
+   ],
+   [
+    "»",
+    176
+   ],
+   [
+    "—",
+    145
+   ],
+   [
+    "a",
+    26
+   ],
+   [
+    "s",
+    16
+   ],
+   [
+    "o",
+    15
+   ],
+   [
+    "i",
+    15
+   ],
+   [
+    "e",
+    14
+   ],
+   [
+    "r",
+    14
+   ],
+   [
+    "n",
+    12
+   ]
+  ],
+  "n_ignored": 750
+ }
+}

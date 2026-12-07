@@ -1,0 +1,73 @@
+{
+ "code": "kat_Geor",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": {
+  "layout": "ka-t-k0-chromeos",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0574,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ka-t-k0-chromeos",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0574,
+  "untypeable": [],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Geor",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 125986,
+  "n_letters": 122570,
+  "n_letters_core": 122570,
+  "ignored_top": [
+   [
+    "„",
+    110
+   ],
+   [
+    "“",
+    110
+   ],
+   [
+    "i",
+    44
+   ],
+   [
+    "e",
+    40
+   ],
+   [
+    "o",
+    32
+   ],
+   [
+    "r",
+    31
+   ],
+   [
+    "—",
+    30
+   ],
+   [
+    "a",
+    30
+   ],
+   [
+    "n",
+    27
+   ],
+   [
+    "s",
+    26
+   ]
+  ],
+  "n_ignored": 845
+ }
+}

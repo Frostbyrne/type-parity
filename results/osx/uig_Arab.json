@@ -1,0 +1,107 @@
+{
+ "code": "uig_Arab",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "ug-t-k0-osx",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 0.999992,
+  "cov_all": 0.999886,
+  "kpc": 1.0311,
+  "untypeable": [
+   [
+    "\"",
+    11
+   ],
+   [
+    "ئ",
+    1
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "any": {
+  "layout": "ug-t-k0-osx",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 0.999992,
+  "cov_all": 0.999886,
+  "kpc": 1.0311,
+  "untypeable": [
+   [
+    "\"",
+    11
+   ],
+   [
+    "ئ",
+    1
+   ],
+   [
+    "–",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_native_layouts": 1
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 122417,
+  "n_letters": 119392,
+  "n_letters_core": 119392,
+  "ignored_top": [
+   [
+    "i",
+    27
+   ],
+   [
+    "S",
+    22
+   ],
+   [
+    "A",
+    20
+   ],
+   [
+    "P",
+    20
+   ],
+   [
+    "e",
+    20
+   ],
+   [
+    "N",
+    19
+   ],
+   [
+    "T",
+    18
+   ],
+   [
+    "n",
+    16
+   ],
+   [
+    "M",
+    16
+   ],
+   [
+    "a",
+    16
+   ]
+  ],
+  "n_ignored": 464
+ }
+}

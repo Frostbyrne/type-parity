@@ -1,0 +1,91 @@
+{
+ "code": "ell_Grek",
+ "platform": "osx",
+ "ime_required": false,
+ "native": {
+  "layout": "el-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999955,
+  "kpc": 1.1385,
+  "untypeable": [
+   [
+    "–",
+    4
+   ],
+   [
+    "—",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "el-t-k0-osx",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999955,
+  "kpc": 1.1385,
+  "untypeable": [
+   [
+    "–",
+    4
+   ],
+   [
+    "—",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Grek",
+  "base_layout": "en-t-k0-osx",
+  "n_counted": 132404,
+  "n_letters": 129483,
+  "n_letters_core": 129475,
+  "ignored_top": [
+   [
+    "a",
+    124
+   ],
+   [
+    "e",
+    101
+   ],
+   [
+    "i",
+    89
+   ],
+   [
+    "o",
+    82
+   ],
+   [
+    "r",
+    76
+   ],
+   [
+    "n",
+    73
+   ],
+   [
+    "s",
+    67
+   ],
+   [
+    "t",
+    54
+   ],
+   [
+    "l",
+    50
+   ],
+   [
+    "S",
+    47
+   ]
+  ],
+  "n_ignored": 1356
+ }
+}

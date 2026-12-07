@@ -1,0 +1,147 @@
+{
+ "code": "arb_Arab",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "ar-t-k0-windows-azerty",
+  "cov_letters": 0.999989,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999359,
+  "kpc": 1.0493,
+  "untypeable": [
+   [
+    "٠",
+    19
+   ],
+   [
+    "١",
+    12
+   ],
+   [
+    "!",
+    7
+   ],
+   [
+    "٩",
+    5
+   ],
+   [
+    "٢",
+    5
+   ],
+   [
+    "٥",
+    4
+   ],
+   [
+    "٨",
+    4
+   ],
+   [
+    "٧",
+    2
+   ],
+   [
+    "%",
+    2
+   ],
+   [
+    "چ",
+    1
+   ],
+   [
+    "٪",
+    1
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "ps-t-k0-windows",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999472,
+  "kpc": 1.2144,
+  "untypeable": [
+   [
+    "٠",
+    19
+   ],
+   [
+    "١",
+    12
+   ],
+   [
+    "٩",
+    5
+   ],
+   [
+    "٢",
+    5
+   ],
+   [
+    "٥",
+    4
+   ],
+   [
+    "٨",
+    4
+   ],
+   [
+    "٧",
+    2
+   ]
+  ],
+  "n_native_layouts": 3
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 96649,
+  "n_letters": 93942,
+  "n_letters_core": 93941,
+  "ignored_top": [
+   [
+    "e",
+    16
+   ],
+   [
+    "a",
+    13
+   ],
+   [
+    "i",
+    12
+   ],
+   [
+    "T",
+    12
+   ],
+   [
+    "p",
+    10
+   ],
+   [
+    "o",
+    10
+   ],
+   [
+    "S",
+    10
+   ],
+   [
+    "P",
+    9
+   ],
+   [
+    "l",
+    9
+   ],
+   [
+    "r",
+    9
+   ]
+  ],
+  "n_ignored": 260
+ }
+}

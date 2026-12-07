@@ -1,0 +1,118 @@
+{
+ "code": "kas_Deva",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "hi-t-k0-windows",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.997709,
+  "kpc": 1.1131,
+  "untypeable": [
+   [
+    "\"",
+    136
+   ],
+   [
+    ":",
+    35
+   ],
+   [
+    "'",
+    19
+   ],
+   [
+    ";",
+    12
+   ],
+   [
+    "/",
+    10
+   ],
+   [
+    "?",
+    5
+   ],
+   [
+    "$",
+    4
+   ],
+   [
+    "!",
+    3
+   ],
+   [
+    "[",
+    2
+   ],
+   [
+    "]",
+    1
+   ],
+   [
+    "~",
+    1
+   ],
+   [
+    "+",
+    1
+   ],
+   [
+    "\\",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Deva",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 100376,
+  "n_letters": 97026,
+  "n_letters_core": 97024,
+  "ignored_top": [
+   [
+    "a",
+    472
+   ],
+   [
+    "e",
+    363
+   ],
+   [
+    "i",
+    323
+   ],
+   [
+    "n",
+    316
+   ],
+   [
+    "r",
+    289
+   ],
+   [
+    "o",
+    248
+   ],
+   [
+    "s",
+    225
+   ],
+   [
+    "t",
+    193
+   ],
+   [
+    "l",
+    189
+   ],
+   [
+    "h",
+    150
+   ]
+  ],
+  "n_ignored": 4673
+ }
+}

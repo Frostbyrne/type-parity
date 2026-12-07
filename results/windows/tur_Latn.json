@@ -1,0 +1,83 @@
+{
+ "code": "tur_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "tr-t-k0-windows",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0323,
+  "untypeable": [
+   [
+    "ł",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "tr-t-k0-windows",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999992,
+  "kpc": 1.0323,
+  "untypeable": [
+   [
+    "ł",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 118208,
+  "n_letters": 115039,
+  "n_letters_core": 115026,
+  "ignored_top": [
+   [
+    "’",
+    23
+   ],
+   [
+    "“",
+    7
+   ],
+   [
+    "”",
+    7
+   ],
+   [
+    "​",
+    6
+   ],
+   [
+    "—",
+    4
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¥",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 54
+ }
+}

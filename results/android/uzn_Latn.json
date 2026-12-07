@@ -1,0 +1,42 @@
+{
+ "code": "uzn_Latn",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fr-t-k0-android-768dpi",
+  "cov_letters": 0.999992,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999954,
+  "kpc": 1.0267,
+  "untypeable": [
+   [
+    "…",
+    5
+   ],
+   [
+    "ʼ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 131226,
+  "n_letters": 125926,
+  "n_letters_core": 125925,
+  "ignored_top": [
+   [
+    "ʻ",
+    8
+   ],
+   [
+    "",
+    1
+   ]
+  ],
+  "n_ignored": 9
+ }
+}

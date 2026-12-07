@@ -1,0 +1,94 @@
+{
+ "code": "bjn_Arab",
+ "platform": "android",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fa-t-k0-android",
+  "cov_letters": 0.942017,
+  "cov_letters_core": 0.94202,
+  "cov_all": 0.932434,
+  "kpc": 1.0657,
+  "untypeable": [
+   [
+    "ڠ",
+    3079
+   ],
+   [
+    "ڬ",
+    904
+   ],
+   [
+    "ڽ",
+    840
+   ],
+   [
+    "ݢ",
+    790
+   ],
+   [
+    ",",
+    311
+   ],
+   [
+    "٠",
+    254
+   ],
+   [
+    "١",
+    184
+   ],
+   [
+    "٢",
+    96
+   ],
+   [
+    "٩",
+    65
+   ],
+   [
+    "٥",
+    65
+   ],
+   [
+    "ۑ",
+    61
+   ],
+   [
+    "٦",
+    53
+   ],
+   [
+    "٨",
+    53
+   ],
+   [
+    "ݞ",
+    51
+   ],
+   [
+    "٣",
+    47
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Arab",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 103336,
+  "n_letters": 99391,
+  "n_letters_core": 99379,
+  "ignored_top": [
+   [
+    "I",
+    1
+   ],
+   [
+    "X",
+    1
+   ]
+  ],
+  "n_ignored": 2
+ }
+}

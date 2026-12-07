@@ -1,0 +1,75 @@
+{
+ "code": "swe_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": {
+  "layout": "sv-t-k0-windows-extended",
+  "cov_letters": 0.999963,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999964,
+  "kpc": 1.0284,
+  "untypeable": [
+   [
+    "ç",
+    1
+   ],
+   [
+    "ş",
+    1
+   ],
+   [
+    "ă",
+    1
+   ],
+   [
+    "İ",
+    1
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "any": {
+  "layout": "cs-t-k0-windows",
+  "cov_letters": 0.999982,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999982,
+  "kpc": 1.0866,
+  "untypeable": [
+   [
+    "ñ",
+    2
+   ]
+  ],
+  "n_native_layouts": 2
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 111953,
+  "n_letters": 109006,
+  "n_letters_core": 108988,
+  "ignored_top": [
+   [
+    "”",
+    16
+   ],
+   [
+    "–",
+    7
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "—",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 27
+ }
+}

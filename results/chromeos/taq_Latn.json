@@ -1,0 +1,90 @@
+{
+ "code": "taq_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fi-t-k0-chromeos",
+  "cov_letters": 0.962375,
+  "cov_letters_core": 0.962434,
+  "cov_all": 0.963588,
+  "kpc": 1.1366,
+  "untypeable": [
+   [
+    "ɣ",
+    2079
+   ],
+   [
+    "ǝ",
+    1661
+   ],
+   [
+    "Ɣ",
+    4
+   ],
+   [
+    "ɛ",
+    1
+   ],
+   [
+    "ɔ",
+    1
+   ],
+   [
+    "Ǝ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 102905,
+  "n_letters": 99588,
+  "n_letters_core": 99558,
+  "ignored_top": [
+   [
+    "“",
+    14
+   ],
+   [
+    "”",
+    11
+   ],
+   [
+    "’",
+    7
+   ],
+   [
+    "‘",
+    7
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "–",
+    2
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ],
+   [
+    "Γ",
+    1
+   ]
+  ],
+  "n_ignored": 51
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "code": "tam_Taml",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "in(tamilnet)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0307,
+  "untypeable": [],
+  "n_native_layouts": 5
+ },
+ "any": {
+  "layout": "in(tamilnet)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0307,
+  "untypeable": [],
+  "n_native_layouts": 5
+ },
+ "native_excluded_by_script": [
+  "in(tamilnet_TAB)",
+  "in(tamilnet_TSCII)",
+  "lk(tam_TAB)"
+ ]
+}

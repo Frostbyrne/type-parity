@@ -1,0 +1,70 @@
+{
+ "code": "sag_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cs-t-k0-windows",
+  "cov_letters": 0.999991,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999991,
+  "kpc": 1.0819,
+  "untypeable": [
+   [
+    "ñ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 111241,
+  "n_letters": 108517,
+  "n_letters_core": 108502,
+  "ignored_top": [
+   [
+    "“",
+    10
+   ],
+   [
+    "”",
+    8
+   ],
+   [
+    "«",
+    5
+   ],
+   [
+    "»",
+    5
+   ],
+   [
+    "’",
+    5
+   ],
+   [
+    "—",
+    4
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "‘",
+    1
+   ],
+   [
+    "¾",
+    1
+   ],
+   [
+    "½",
+    1
+   ]
+  ],
+  "n_ignored": 43
+ }
+}

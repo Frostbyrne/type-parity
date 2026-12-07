@@ -1,0 +1,18 @@
+{
+ "code": "mni_Beng",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "in(ben_baishakhi)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.162,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "native_excluded_by_script": [
+  "in(mni)"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "code": "mkd_Cyrl",
+ "platform": "android",
+ "ime_required": false,
+ "native": {
+  "layout": "mk-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.027,
+  "untypeable": [],
+  "n_native_layouts": 3
+ },
+ "any": {
+  "layout": "mk-t-k0-android-600dpi",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.027,
+  "untypeable": [],
+  "n_native_layouts": 3
+ },
+ "counting": {
+  "script": "Cyrl",
+  "base_layout": "en-t-k0-android",
+  "n_counted": 115836,
+  "n_letters": 112840,
+  "n_letters_core": 112835,
+  "ignored_top": [
+   [
+    "„",
+    127
+   ],
+   [
+    "i",
+    34
+   ],
+   [
+    "a",
+    32
+   ],
+   [
+    "o",
+    32
+   ],
+   [
+    "s",
+    28
+   ],
+   [
+    "e",
+    28
+   ],
+   [
+    "n",
+    25
+   ],
+   [
+    "t",
+    22
+   ],
+   [
+    "S",
+    19
+   ],
+   [
+    "r",
+    18
+   ]
+  ],
+  "n_ignored": 592
+ }
+}

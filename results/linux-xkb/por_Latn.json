@@ -1,0 +1,24 @@
+{
+ "code": "por_Latn",
+ "platform": "linux-xkb",
+ "ime_required": false,
+ "native": {
+  "layout": "br(dvorak)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0257,
+  "untypeable": [],
+  "n_native_layouts": 13
+ },
+ "any": {
+  "layout": "br(dvorak)",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0257,
+  "untypeable": [],
+  "n_native_layouts": 13
+ },
+ "native_excluded_by_script": []
+}

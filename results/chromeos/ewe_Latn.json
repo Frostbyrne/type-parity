@@ -1,0 +1,90 @@
+{
+ "code": "ewe_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "fi-t-k0-chromeos",
+  "cov_letters": 0.928533,
+  "cov_letters_core": 0.928538,
+  "cov_all": 0.930178,
+  "kpc": 1.1399,
+  "untypeable": [
+   [
+    "ɔ",
+    4319
+   ],
+   [
+    "ɖ",
+    2397
+   ],
+   [
+    "ɣ",
+    229
+   ],
+   [
+    "ɛ",
+    108
+   ],
+   [
+    "Ɖ",
+    22
+   ],
+   [
+    "Ɣ",
+    19
+   ],
+   [
+    "ᴐ",
+    1
+   ],
+   [
+    "ƞ",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 101630,
+  "n_letters": 99291,
+  "n_letters_core": 99270,
+  "ignored_top": [
+   [
+    "ͻ",
+    835
+   ],
+   [
+    "ט",
+    45
+   ],
+   [
+    "’",
+    3
+   ],
+   [
+    "¥",
+    3
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "“",
+    1
+   ],
+   [
+    "”",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 891
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "code": "wol_Latn",
+ "platform": "chromeos",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "de-BE-t-k0-chromeos",
+  "cov_letters": 1.0,
+  "cov_letters_core": 1.0,
+  "cov_all": 1.0,
+  "kpc": 1.0962,
+  "untypeable": [],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-chromeos",
+  "n_counted": 102099,
+  "n_letters": 99312,
+  "n_letters_core": 99281,
+  "ignored_top": [
+   [
+    "’",
+    56
+   ],
+   [
+    "”",
+    37
+   ],
+   [
+    "“",
+    33
+   ],
+   [
+    "‘",
+    20
+   ],
+   [
+    "–",
+    9
+   ],
+   [
+    "—",
+    5
+   ],
+   [
+    "«",
+    5
+   ],
+   [
+    "»",
+    5
+   ],
+   [
+    "…",
+    3
+   ],
+   [
+    "²",
+    2
+   ]
+  ],
+  "n_ignored": 180
+ }
+}

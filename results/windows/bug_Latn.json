@@ -1,0 +1,62 @@
+{
+ "code": "bug_Latn",
+ "platform": "windows",
+ "ime_required": false,
+ "native": null,
+ "any": {
+  "layout": "cs-t-k0-windows",
+  "cov_letters": 0.999983,
+  "cov_letters_core": 1.0,
+  "cov_all": 0.999983,
+  "kpc": 1.0513,
+  "untypeable": [
+   [
+    "ñ",
+    1
+   ],
+   [
+    "ī",
+    1
+   ]
+  ],
+  "n_native_layouts": 0
+ },
+ "counting": {
+  "script": "Latn",
+  "base_layout": "en-t-k0-windows",
+  "n_counted": 119780,
+  "n_letters": 114711,
+  "n_letters_core": 114697,
+  "ignored_top": [
+   [
+    "’",
+    393
+   ],
+   [
+    "“",
+    16
+   ],
+   [
+    "”",
+    11
+   ],
+   [
+    "–",
+    4
+   ],
+   [
+    "²",
+    2
+   ],
+   [
+    "⅓",
+    1
+   ],
+   [
+    "°",
+    1
+   ]
+  ],
+  "n_ignored": 428
+ }
+}
