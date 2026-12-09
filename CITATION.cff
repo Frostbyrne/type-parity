@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Can you type your language? Built-in keyboard layouts measured across 204 languages, plus generated layouts for the gaps"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.1"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Frostbyrne/type-parity"
