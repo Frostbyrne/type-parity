@@ -1,5 +1,7 @@
 # Type Parity: can you type your language?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011751.svg)](https://doi.org/10.5281/zenodo.25011751)
+
 We took the same text in **204 languages** (FLORES-200) and measured how much of each language's own-script text can be typed with the keyboard layouts **built into** each platform, and at what keystroke cost. Then we generated completed layouts for the languages that are left out.
 
 ## Findings
